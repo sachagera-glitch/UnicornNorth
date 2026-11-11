@@ -19,7 +19,7 @@ async function main() {
     await client.query("DELETE FROM cma_decade_stats");
     await client.query("DELETE FROM unicorns");
 
-    // ── Unicorns (118 companies) ──────────────
+    // ── Unicorns (119 companies) ──────────────
     const unicorns = [
       ["Nortel / BNR", 1895, 114, "Capped at 2009: Filed Ch. 11 / CCAA bankruptcy in 2009", "Ottawa-Gatineau", "Telecom", 'N/A', "1990s", 768.6, "Defunct", false, null],
       ["JDS Uniphase (JDSU)", 1981, 34, "Capped at 2015: Split into Lumentum & Viavi 2015; JDSU name retired", "Ottawa-Gatineau", "Telecom", 'Jozef Straus; Kevin Kalkhoven', "1990s", 295.0, "Acquired", false, 'US'],
@@ -139,6 +139,7 @@ async function main() {
       ["Clarity (formerly Hiive)", 2021, 5, "Active: age uses current year (2026)", "Vancouver", "Fintech", "Sim Desai", "2020s", 1.17, "Private", false, null],
       ["Propel Holdings", 2011, 15, "Active: age uses current year (2026)", "Toronto", "Fintech", "Clive Kinross", "2020s", 1.50, "Public", false, null],
       ["Hostaway", 2015, 11, "Active: age uses current year (2026)", "Toronto", "Travel Tech", "Marcus Räder", "2020s", 1.30, "Private", false, null],
+      ["Blue J", 2015, 11, "Active: age uses current year (2026)", "Toronto", "AI", "Benjamin Alarie, Anthony Niblett, Albert Yoon, Brett Janssen", "2020s", 1.0, "Private", false, null],
     ];
 
     for (const u of unicorns) {
@@ -176,7 +177,7 @@ async function main() {
       ["Toronto", "1990s", 2, 0.50],
       ["Toronto", "2000s", 2, 0.40],
       ["Toronto", "2010s", 3, 0.55],
-      ["Toronto", "2020s", 37, 5.97],
+      ["Toronto", "2020s", 38, 6.13],
 
       // Vancouver
       ["Vancouver", "1990s", 1, 0.63],
@@ -243,7 +244,6 @@ async function main() {
       ["Spellbook", "St. John's", "Legal AI"],
       ["Clutch", "Toronto", "E-Commerce / Auto Retail"],
       ["Electrovaya", "Toronto", "Energy Storage / Batteries"],
-      ["Blue J", "Toronto", "AI / Tax & Legal Research"],
       ["Relay", "Toronto", "Fintech (SMB banking)"],
     ];
 

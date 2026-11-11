@@ -11,7 +11,7 @@ interface CmaPosition {
 }
 
 const CMA_POSITIONS: CmaPosition[] = [
-  { name: "Toronto", x: 625, y: 655, rate: 1.36, count: 37 },
+  { name: "Toronto", x: 625, y: 655, rate: 1.40, count: 38 },
   { name: "Montréal", x: 710, y: 615, rate: 1.08, count: 11 },
   { name: "Vancouver", x: 135, y: 585, rate: 2.36, count: 22 },
   { name: "Ottawa-Gatineau", x: 678, y: 622, rate: 6.18, count: 26 },

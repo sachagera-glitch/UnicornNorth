@@ -6,11 +6,11 @@ import { Unicorn, CmaDecadeStat } from "@prisma/client";
 export const metadata: Metadata = {
   title: "Canadian Unicorn Leadership Board & Master Ledger | UnicornNorth",
   description:
-    "Browse the complete master ledger and leadership board of all 118 Canadian $1B+ unicorn companies from 1990 to 2026, ranked by inflation-adjusted peak valuation, founding era, status, and tech hub.",
+    "Browse the complete master ledger and leadership board of all 119 Canadian $1B+ unicorn companies from 1990 to 2026, ranked by inflation-adjusted peak valuation, founding era, status, and tech hub.",
   openGraph: {
     title: "Canadian Unicorn Leadership Board & Master Ledger | UnicornNorth",
     description:
-      "Browse the complete master ledger and leadership board of all 118 Canadian $1B+ unicorn companies from 1990 to 2026, ranked by inflation-adjusted peak valuation, founding era, status, and tech hub.",
+      "Browse the complete master ledger and leadership board of all 119 Canadian $1B+ unicorn companies from 1990 to 2026, ranked by inflation-adjusted peak valuation, founding era, status, and tech hub.",
     url: "https://www.unicornnorth.com/leadership-board",
     siteName: "UnicornNorth",
     images: [

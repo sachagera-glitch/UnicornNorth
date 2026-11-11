@@ -26,7 +26,6 @@ const cuspData = [
   { name: "Spellbook", cma: "St. John's", val: 490, growth: 85, sector: "Legal AI" },
   { name: "Clutch", cma: "Toronto", val: 575, growth: 80, sector: "E-Commerce / Auto Retail" },
   { name: "Electrovaya", cma: "Toronto", val: 700, growth: 70, sector: "Energy Storage / Batteries" },
-  { name: "Blue J", cma: "Toronto", val: 415, growth: 85, sector: "AI / Tax & Legal Research" },
   { name: "Relay", cma: "Toronto", val: 400, growth: 85, sector: "Fintech (SMB banking)" },
 ];
 

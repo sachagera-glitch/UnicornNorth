@@ -6,11 +6,11 @@ import { Unicorn, CmaDecadeStat } from "@prisma/client";
 export const metadata: Metadata = {
   title: "About UnicornNorth — Honoring Canada's Tech Builders | UnicornNorth",
   description:
-    "Learn about UnicornNorth's mission to document, recognize, and celebrate the founders and companies that shaped Canada's $2.22 Trillion technology ecosystem from 1990 to 2026.",
+    "Learn about UnicornNorth's mission to document, recognize, and celebrate the founders and companies that shaped Canada's $2.23 Trillion technology ecosystem from 1990 to 2026.",
   openGraph: {
     title: "About UnicornNorth — Honoring Canada's Tech Builders | UnicornNorth",
     description:
-      "Learn about UnicornNorth's mission to document, recognize, and celebrate the founders and companies that shaped Canada's $2.22 Trillion technology ecosystem from 1990 to 2026.",
+      "Learn about UnicornNorth's mission to document, recognize, and celebrate the founders and companies that shaped Canada's $2.23 Trillion technology ecosystem from 1990 to 2026.",
     url: "https://www.unicornnorth.com/about",
     siteName: "UnicornNorth",
     images: [
