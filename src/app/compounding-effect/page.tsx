@@ -6,11 +6,11 @@ import { Unicorn, CmaDecadeStat } from "@prisma/client";
 export const metadata: Metadata = {
   title: "The Compounding Effect — Canadian Tech Lineage Trees | UnicornNorth",
   description:
-    "Explore the Compounding Effect across Canadian tech history: interactive lineage trees mapping hundreds of spinoffs, alumni startups, and unicorn ventures seeded by Shopify, Nortel & BNR, Cognos, and the NRC.",
+    "Explore the Compounding Effect across Canadian tech history: interactive lineage trees mapping hundreds of spinoffs, alumni startups, and unicorn ventures seeded by Shopify, BlackBerry, Nortel & BNR, Cognos, and the NRC.",
   openGraph: {
     title: "The Compounding Effect — Canadian Tech Lineage Trees | UnicornNorth",
     description:
-      "Explore the Compounding Effect across Canadian tech history: interactive lineage trees mapping hundreds of spinoffs, alumni startups, and unicorn ventures seeded by Shopify, Nortel & BNR, Cognos, and the NRC.",
+      "Explore the Compounding Effect across Canadian tech history: interactive lineage trees mapping hundreds of spinoffs, alumni startups, and unicorn ventures seeded by Shopify, BlackBerry, Nortel & BNR, Cognos, and the NRC.",
     url: "https://www.unicornnorth.com/compounding-effect",
     siteName: "UnicornNorth",
     images: [

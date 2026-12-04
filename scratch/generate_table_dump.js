@@ -50,6 +50,7 @@ const SECTOR_MAPPING = {
   "AI Hardware": "AI",
   "Industrial AI": "AI",
   "AI/Search": "AI",
+  "AI Rollup": "AI",
   "Health": "Health",
   "Healthtech": "Health",
   "Biotech": "Health",
@@ -103,7 +104,7 @@ const unicorns = [
   ["Verafin", 2003, 18, "Capped at 2021: Acquired by Nasdaq Feb 2021; rebranded Nasdaq Verafin", "St. John's", "Cyber/Fintech", 'Jamie King, Raymond Pretty', "2020s", 4.1, "Acquired", false, 'US'],
   ["ApplyBoard", 2015, 11, "Active: age uses current year (2026)", "Waterloo-Kitchener-C", "Edtech", 'Martin, Meti & Massi Basiri', "2020s", 4.0, "Private", false, null],
   ["MDA Space", 1969, 57, "Active: age uses current year (2026)", "Toronto", "Space Tech", 'John S. MacDonald', "2020s", 4.0, "Public", false, null],
-  ["Tenstorrent", 2016, 10, "Active: age uses current year (2026)", "Toronto", "AI", 'Ljubisa Bajic', "2020s", 6.0, "Private", false, null],
+  ["Tenstorrent", 2016, 10, "Active: age uses current year (2026)", "Toronto", "AI", 'Ljubisa Bajic', "2020s", 8.8, "Private", false, null],
   ["Mitel", 1973, 53, "Active: age uses current year (2026)", "Ottawa-Gatineau", "Telecom", 'Terry Matthews, Michael Cowpland', "1980s", 5.5, "Private (post-Ch. 11)", false, null],
   ["Entrust", 1996, 30, "Active: age uses current year (2026)", "Ottawa-Gatineau", "Cybersecurity", 'Nortel spin-off', "2000s", 3.7, "Acquired", false, 'US'],
   ["Fullscript", 2011, 15, "Active: age uses current year (2026)", "Ottawa-Gatineau", "Digital Health", 'Kyle Braatz, Brad Dyment, Chris Wise', "2020s", 6.0, "Private", false, null],
@@ -170,6 +171,9 @@ const unicorns = [
   ["Propel Holdings", 2011, 15, "Active: age uses current year (2026)", "Toronto", "Fintech", "Clive Kinross", "2020s", 1.50, "Public", false, null],
   ["Hostaway", 2015, 11, "Active: age uses current year (2026)", "Toronto", "Travel Tech", "Marcus Räder", "2020s", 1.30, "Private", false, null],
   ["Blue J", 2015, 11, "Active: age uses current year (2026)", "Toronto", "AI", "Benjamin Alarie, Anthony Niblett, Albert Yoon, Brett Janssen", "2020s", 1.0, "Private", false, null],
+  ["Beacon Software", 2024, 2, "Active: age uses current year (2026)", "Toronto", "AI Rollup", "Nilam Ganenthiran, Divya Gupta", "2020s", 2.40, "Private", false, null],
+  ["Taalas", 2023, 3, "Capped at 2026: Acquired by AMD for US$2.9B; announced Aug 2026, closed Nov 2026", "Toronto", "AI Hardware", "Ljubisa Bajic, Drago Ignjatovic, Lejla Bajic", "2020s", 4.10, "Acquired", false, "US"],
+  ["Kepler Communications", 2015, 11, "Active: age uses current year (2026)", "Toronto", "Space Tech", "Mina Mitry, Wen Cheng Chong, Mark Michael, Jeffrey Osborne", "2020s", 1.40, "Private", false, null],
 ];
 
 const results = unicorns.map(u => {

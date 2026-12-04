@@ -1,0 +1,721 @@
+{
+  "unicorns": {
+    "Nortel / BNR": {
+      "slug": "nortel-bnr",
+      "wikiFile": "File:Logo Nortel Networks.svg",
+      "logoUrl": "/logos/nortel-bnr.png"
+    },
+    "JDS Uniphase (JDSU)": {
+      "slug": "jds-uniphase",
+      "domain": "viavisolutions.com",
+      "logoUrl": "/logos/jds-uniphase.png"
+    },
+    "Shopify": {
+      "slug": "shopify",
+      "domain": "shopify.com",
+      "logoUrl": "/logos/shopify.png"
+    },
+    "BlackBerry (RIM)": {
+      "slug": "blackberry",
+      "domain": "blackberry.com",
+      "logoUrl": "/logos/blackberry.png"
+    },
+    "Constellation Software": {
+      "slug": "constellation-software",
+      "domain": "csisoftware.com",
+      "logoUrl": "/logos/constellation-software.png"
+    },
+    "Celestica": {
+      "slug": "celestica",
+      "domain": "celestica.com",
+      "logoUrl": "/logos/celestica.png"
+    },
+    "CGI Inc.": {
+      "slug": "cgi",
+      "domain": "cgi.com",
+      "logoUrl": "/logos/cgi.jpg"
+    },
+    "360networks": {
+      "slug": "360networks",
+      "domain": "zayo.com",
+      "logoUrl": "/logos/360networks.jpg"
+    },
+    "Digital Equipment (Canada)": {
+      "slug": "digital-equipment",
+      "wikiFile": "File:Digital Equipment Corporation 1993 logo.svg",
+      "logoUrl": "/logos/digital-equipment.png"
+    },
+    "Newbridge Networks": {
+      "slug": "newbridge-networks",
+      "wikiFile": "File:Newbridge Networks logo.svg",
+      "logoUrl": "/logos/newbridge-networks.png"
+    },
+    "Lightspeed Commerce": {
+      "slug": "lightspeed",
+      "domain": "lightspeedhq.com",
+      "logoUrl": "/logos/lightspeed.png"
+    },
+    "Nuvei": {
+      "slug": "nuvei",
+      "domain": "nuvei.com",
+      "logoUrl": "/logos/nuvei.png"
+    },
+    "OpenText": {
+      "slug": "opentext",
+      "domain": "opentext.com",
+      "logoUrl": "/logos/opentext.png"
+    },
+    "AbCellera Biologics": {
+      "slug": "abcellera",
+      "domain": "abcellera.com",
+      "logoUrl": "/logos/abcellera.png"
+    },
+    "Xanadu": {
+      "slug": "xanadu",
+      "domain": "xanadu.ai",
+      "logoUrl": "/logos/xanadu.png"
+    },
+    "ATI Technologies": {
+      "slug": "ati-technologies",
+      "wikiFile": "File:ATI Technologies (logo).svg",
+      "logoUrl": "/logos/ati-technologies.png"
+    },
+    "Hut 8 Corp": {
+      "slug": "hut-8",
+      "domain": "hut8.com",
+      "logoUrl": "/logos/hut-8.png"
+    },
+    "Dapper Labs": {
+      "slug": "dapper-labs",
+      "domain": "dapperlabs.com",
+      "logoUrl": "/logos/dapper-labs.png"
+    },
+    "Cognos": {
+      "slug": "cognos",
+      "wikiFile": "File:Cognos wordmark.svg",
+      "logoUrl": "/logos/cognos.png"
+    },
+    "Telesat": {
+      "slug": "telesat",
+      "domain": "telesat.com",
+      "logoUrl": "/logos/telesat.png"
+    },
+    "1Password": {
+      "slug": "1password",
+      "domain": "1password.com",
+      "logoUrl": "/logos/1password.png"
+    },
+    "Telus International (TIXT)": {
+      "slug": "telus-international",
+      "domain": "telusdigital.com",
+      "logoUrl": "/logos/telus-international.png"
+    },
+    "Cohere": {
+      "slug": "cohere",
+      "domain": "cohere.com",
+      "logoUrl": "/logos/cohere.png"
+    },
+    "Hopper": {
+      "slug": "hopper",
+      "domain": "hopper.com",
+      "logoUrl": "/logos/hopper.png"
+    },
+    "MDS Nordion": {
+      "slug": "mds-nordion",
+      "domain": "nordion.com",
+      "logoUrl": "/logos/mds-nordion.png"
+    },
+    "Kinaxis": {
+      "slug": "kinaxis",
+      "domain": "kinaxis.com",
+      "logoUrl": "/logos/kinaxis.png"
+    },
+    "Corel (Alludo)": {
+      "slug": "corel-alludo",
+      "domain": "corel.com",
+      "logoUrl": "/logos/corel-alludo.ico"
+    },
+    "PointClickCare": {
+      "slug": "pointclickcare",
+      "domain": "pointclickcare.com",
+      "logoUrl": "/logos/pointclickcare.png"
+    },
+    "Lumonics": {
+      "slug": "lumonics",
+      "logoUrl": null
+    },
+    "Wealthsimple": {
+      "slug": "wealthsimple",
+      "domain": "wealthsimple.com",
+      "logoUrl": "/logos/wealthsimple.png"
+    },
+    "SSENSE": {
+      "slug": "ssense",
+      "domain": "ssense.com",
+      "logoUrl": "/logos/ssense.png"
+    },
+    "Geotab": {
+      "slug": "geotab",
+      "domain": "geotab.com",
+      "logoUrl": "/logos/geotab.ico"
+    },
+    "EXFO": {
+      "slug": "exfo",
+      "domain": "exfo.com",
+      "logoUrl": "/logos/exfo.png"
+    },
+    "LayerZero Labs": {
+      "slug": "layerzero-labs",
+      "domain": "layerzero.network",
+      "logoUrl": "/logos/layerzero-labs.png"
+    },
+    "Blockstream": {
+      "slug": "blockstream",
+      "domain": "blockstream.com",
+      "logoUrl": "/logos/blockstream.png"
+    },
+    "Clio": {
+      "slug": "clio",
+      "domain": "clio.com",
+      "logoUrl": "/logos/clio.png"
+    },
+    "Waabi": {
+      "slug": "waabi",
+      "domain": "waabi.ai",
+      "logoUrl": "/logos/waabi.jpg"
+    },
+    "Verafin": {
+      "slug": "verafin",
+      "domain": "verafin.com",
+      "logoUrl": "/logos/verafin.png"
+    },
+    "ApplyBoard": {
+      "slug": "applyboard",
+      "domain": "applyboard.com",
+      "logoUrl": "/logos/applyboard.png"
+    },
+    "MDA Space": {
+      "slug": "mda-space",
+      "domain": "mda.space",
+      "logoUrl": "/logos/mda-space.png"
+    },
+    "Tenstorrent": {
+      "slug": "tenstorrent",
+      "domain": "tenstorrent.com",
+      "logoUrl": "/logos/tenstorrent.png"
+    },
+    "Mitel": {
+      "slug": "mitel",
+      "domain": "mitel.com",
+      "logoUrl": null
+    },
+    "Entrust": {
+      "slug": "entrust",
+      "domain": "entrust.com",
+      "logoUrl": "/logos/entrust.png"
+    },
+    "Fullscript": {
+      "slug": "fullscript",
+      "domain": "fullscript.com",
+      "logoUrl": "/logos/fullscript.png"
+    },
+    "StackAdapt": {
+      "slug": "stackadapt",
+      "domain": "stackadapt.com",
+      "logoUrl": "/logos/stackadapt.png"
+    },
+    "N-able": {
+      "slug": "n-able",
+      "domain": "n-able.com",
+      "logoUrl": "/logos/n-able.png"
+    },
+    "Docebo": {
+      "slug": "docebo",
+      "domain": "docebo.com",
+      "logoUrl": "/logos/docebo.png"
+    },
+    "Caseware": {
+      "slug": "caseware",
+      "domain": "caseware.com",
+      "logoUrl": "/logos/caseware.png"
+    },
+    "Meropost": {
+      "slug": "maropost",
+      "domain": "maropost.com",
+      "logoUrl": "/logos/maropost.png"
+    },
+    "Valsoft Corp": {
+      "slug": "valsoft",
+      "domain": "valsoftcorp.com",
+      "logoUrl": "/logos/valsoft.jpg"
+    },
+    "Plusgrade": {
+      "slug": "plusgrade",
+      "domain": "plusgrade.com",
+      "logoUrl": "/logos/plusgrade.png"
+    },
+    "Clearco": {
+      "slug": "clearco",
+      "domain": "clear.co",
+      "logoUrl": "/logos/clearco.png"
+    },
+    "SHL Systemhouse": {
+      "slug": "shl-systemhouse",
+      "logoUrl": null
+    },
+    "Dye & Durham": {
+      "slug": "dye-and-durham",
+      "domain": "dyedurham.com",
+      "logoUrl": "/logos/dye-and-durham.png"
+    },
+    "Article": {
+      "slug": "article",
+      "domain": "article.com",
+      "logoUrl": "/logos/article.png"
+    },
+    "FGF Brands": {
+      "slug": "fgf-brands",
+      "domain": "fgfbrands.com",
+      "logoUrl": "/logos/fgf-brands.png"
+    },
+    "Tailscale": {
+      "slug": "tailscale",
+      "domain": "tailscale.com",
+      "logoUrl": "/logos/tailscale.png"
+    },
+    "Ross Video": {
+      "slug": "ross-video",
+      "domain": "rossvideo.com",
+      "logoUrl": "/logos/ross-video.png"
+    },
+    "Trulioo": {
+      "slug": "trulioo",
+      "domain": "trulioo.com",
+      "logoUrl": "/logos/trulioo.png"
+    },
+    "WiLAN": {
+      "slug": "wilan",
+      "domain": "wilan.com",
+      "logoUrl": "/logos/wilan.png"
+    },
+    "Cority": {
+      "slug": "cority",
+      "domain": "cority.com",
+      "logoUrl": "/logos/cority.png"
+    },
+    "Global Relay": {
+      "slug": "global-relay",
+      "domain": "globalrelay.com",
+      "logoUrl": "/logos/global-relay.png"
+    },
+    "Jobber": {
+      "slug": "jobber",
+      "domain": "getjobber.com",
+      "logoUrl": "/logos/jobber.png"
+    },
+    "Nexii": {
+      "slug": "nexii",
+      "domain": "nexii.com",
+      "logoUrl": "/logos/nexii.png"
+    },
+    "Paper Education": {
+      "slug": "paper-education",
+      "domain": "paper.co",
+      "logoUrl": "/logos/paper-education.png"
+    },
+    "Converge Technology Solutions": {
+      "slug": "converge-tech",
+      "domain": "convergetp.com",
+      "logoUrl": "/logos/converge-tech.png"
+    },
+    "Magnet Forensics": {
+      "slug": "magnet-forensics",
+      "domain": "magnetforensics.com",
+      "logoUrl": "/logos/magnet-forensics.png"
+    },
+    "Assent": {
+      "slug": "assent",
+      "domain": "assent.com",
+      "logoUrl": "/logos/assent.png"
+    },
+    "Jane Software": {
+      "slug": "jane-software",
+      "domain": "jane.app",
+      "logoUrl": "/logos/jane-software.png"
+    },
+    "Zarlink": {
+      "slug": "zarlink",
+      "logoUrl": null
+    },
+    "Thinkific": {
+      "slug": "thinkific",
+      "domain": "thinkific.com",
+      "logoUrl": "/logos/thinkific.png"
+    },
+    "Ada": {
+      "slug": "ada",
+      "domain": "ada.cx",
+      "logoUrl": "/logos/ada.png"
+    },
+    "Fulcrum (Hummingbird)": {
+      "slug": "fulcrum-hummingbird",
+      "logoUrl": null
+    },
+    "eSentire": {
+      "slug": "esentire",
+      "domain": "esentire.com",
+      "logoUrl": "/logos/esentire.png"
+    },
+    "Hootsuite": {
+      "slug": "hootsuite",
+      "domain": "hootsuite.com",
+      "logoUrl": "/logos/hootsuite.png"
+    },
+    "Kik": {
+      "slug": "kik",
+      "domain": "kik.com",
+      "logoUrl": "/logos/kik.png"
+    },
+    "Prophix": {
+      "slug": "prophix",
+      "domain": "prophix.com",
+      "logoUrl": "/logos/prophix.png"
+    },
+    "BlueCat Networks": {
+      "slug": "bluecat",
+      "domain": "bluecatnetworks.com",
+      "logoUrl": "/logos/bluecat.png"
+    },
+    "SOTI": {
+      "slug": "soti",
+      "domain": "soti.net",
+      "logoUrl": "/logos/soti.jpg"
+    },
+    "Semios": {
+      "slug": "semios",
+      "domain": "semios.com",
+      "logoUrl": "/logos/semios.png"
+    },
+    "Svante": {
+      "slug": "svante",
+      "domain": "svanteinc.com",
+      "logoUrl": "/logos/svante.png"
+    },
+    "Visier": {
+      "slug": "visier",
+      "domain": "visier.com",
+      "logoUrl": "/logos/visier.png"
+    },
+    "FreshBooks": {
+      "slug": "freshbooks",
+      "domain": "freshbooks.com",
+      "logoUrl": "/logos/freshbooks.png"
+    },
+    "Benevity": {
+      "slug": "benevity",
+      "domain": "benevity.com",
+      "logoUrl": "/logos/benevity.png"
+    },
+    "Axelar": {
+      "slug": "axelar",
+      "domain": "axelar.network",
+      "logoUrl": "/logos/axelar.png"
+    },
+    "Neo Financial": {
+      "slug": "neo-financial",
+      "domain": "neofinancial.com",
+      "logoUrl": "/logos/neo-financial.png"
+    },
+    "Coveo": {
+      "slug": "coveo",
+      "domain": "coveo.com",
+      "logoUrl": "/logos/coveo.png"
+    },
+    "Vena Solutions": {
+      "slug": "vena-solutions",
+      "domain": "venasolutions.com",
+      "logoUrl": "/logos/vena-solutions.png"
+    },
+    "Vention": {
+      "slug": "vention",
+      "domain": "vention.io",
+      "logoUrl": "/logos/vention.png"
+    },
+    "Koho Financial": {
+      "slug": "koho",
+      "domain": "koho.ca",
+      "logoUrl": "/logos/koho.png"
+    },
+    "Dragonwave": {
+      "slug": "dragonwave",
+      "logoUrl": null
+    },
+    "GaN Systems": {
+      "slug": "gan-systems",
+      "domain": "gansystems.com",
+      "logoUrl": null
+    },
+    "League": {
+      "slug": "league",
+      "domain": "league.com",
+      "logoUrl": "/logos/league.png"
+    },
+    "WELL Health": {
+      "slug": "well-health",
+      "domain": "well.company",
+      "logoUrl": "/logos/well-health.png"
+    },
+    "Prodigy Education": {
+      "slug": "prodigy-education",
+      "domain": "prodigygame.com",
+      "logoUrl": "/logos/prodigy-education.png"
+    },
+    "TouchBistro": {
+      "slug": "touchbistro",
+      "domain": "touchbistro.com",
+      "logoUrl": "/logos/touchbistro.png"
+    },
+    "GeoComply": {
+      "slug": "geocomply",
+      "domain": "geocomply.com",
+      "logoUrl": "/logos/geocomply.png"
+    },
+    "Figment": {
+      "slug": "figment",
+      "domain": "figment.io",
+      "logoUrl": "/logos/figment.png"
+    },
+    "LeddarTech": {
+      "slug": "leddartech",
+      "domain": "leddartech.com",
+      "logoUrl": "/logos/leddartech.png"
+    },
+    "Banyon Software": {
+      "slug": "banyan-software",
+      "domain": "banyansoftware.com",
+      "logoUrl": "/logos/banyan-software.png"
+    },
+    "Farmers Edge": {
+      "slug": "farmers-edge",
+      "domain": "farmersedge.ca",
+      "logoUrl": "/logos/farmers-edge.png"
+    },
+    "Copperleaf Technologies": {
+      "slug": "copperleaf",
+      "domain": "copperleaf.com",
+      "logoUrl": "/logos/copperleaf.png"
+    },
+    "Nord Quantique": {
+      "slug": "nord-quantique",
+      "domain": "nordquantique.ca",
+      "logoUrl": "/logos/nord-quantique.png"
+    },
+    "Photonic": {
+      "slug": "photonic",
+      "domain": "photonic.com",
+      "logoUrl": "/logos/photonic.png"
+    },
+    "Turbopuffer": {
+      "slug": "turbopuffer",
+      "domain": "turbopuffer.com",
+      "logoUrl": "/logos/turbopuffer.png"
+    },
+    "Beacon Software": {
+      "slug": "beacon-software",
+      "domain": "beaconsoftware.com",
+      "logoUrl": "/logos/beacon-software.png"
+    },
+    "Nesto": {
+      "slug": "nesto",
+      "domain": "nesto.ca",
+      "logoUrl": "/logos/nesto.png"
+    },
+    "Calian Group": {
+      "slug": "calian",
+      "domain": "calian.com",
+      "logoUrl": "/logos/calian.png"
+    },
+    "Ranovus": {
+      "slug": "ranovus",
+      "domain": "ranovus.com",
+      "logoUrl": "/logos/ranovus.png"
+    },
+    "Eddyfi Technologies": {
+      "slug": "eddyfi",
+      "domain": "eddyfi.com",
+      "logoUrl": "/logos/eddyfi.png"
+    },
+    "UniUni": {
+      "slug": "uniuni",
+      "domain": "uniuni.com",
+      "logoUrl": "/logos/uniuni.png"
+    },
+    "Super.com": {
+      "slug": "super-com",
+      "domain": "super.com",
+      "logoUrl": "/logos/super-com.png"
+    },
+    "CoolIT Systems": {
+      "slug": "coolit-systems",
+      "domain": "coolitsystems.com",
+      "logoUrl": "/logos/coolit-systems.png"
+    },
+    "Miovision": {
+      "slug": "miovision",
+      "domain": "miovision.com",
+      "logoUrl": "/logos/miovision.png"
+    },
+    "Solink": {
+      "slug": "solink",
+      "domain": "solink.com",
+      "logoUrl": "/logos/solink.png"
+    },
+    "Clarity (formerly Hiive)": {
+      "slug": "clarity-hiive",
+      "domain": "hiive.com",
+      "logoUrl": "/logos/clarity-hiive.ico"
+    },
+    "Propel Holdings": {
+      "slug": "propel-holdings",
+      "domain": "propelholdings.com",
+      "logoUrl": "/logos/propel-holdings.png"
+    },
+    "Hostaway": {
+      "slug": "hostaway",
+      "domain": "hostaway.com",
+      "logoUrl": "/logos/hostaway.png"
+    },
+    "Blue J": {
+      "slug": "blue-j",
+      "domain": "bluej.com",
+      "logoUrl": "/logos/blue-j.png"
+    },
+    "Taalas": {
+      "slug": "taalas",
+      "domain": "taalas.com",
+      "logoUrl": "/logos/taalas.png"
+    },
+    "Kepler Communications": {
+      "slug": "kepler-communications",
+      "domain": "kepler.space",
+      "logoUrl": "/logos/kepler-communications.png"
+    }
+  },
+  "cusp": {
+    "Solace": {
+      "slug": "solace",
+      "domain": "solace.com",
+      "logoUrl": "/logos/solace.png"
+    },
+    "Mindbridge.ai": {
+      "slug": "mindbridge",
+      "domain": "mindbridge.ai",
+      "logoUrl": "/logos/mindbridge.png"
+    },
+    "Dominion Dynamics": {
+      "slug": "dominion-dynamics",
+      "domain": "defendthedominion.com",
+      "logoUrl": "/logos/dominion-dynamics.png"
+    },
+    "Field Effect Software": {
+      "slug": "field-effect",
+      "domain": "fieldeffect.com",
+      "logoUrl": "/logos/field-effect.png"
+    },
+    "Subterra": {
+      "slug": "subterra",
+      "domain": "subterrarenewables.com",
+      "logoUrl": "/logos/subterra.png"
+    },
+    "Salt XC": {
+      "slug": "salt-xc",
+      "domain": "saltxc.com",
+      "logoUrl": "/logos/salt-xc.png"
+    },
+    "Ecopia AI": {
+      "slug": "ecopia-ai",
+      "domain": "ecopiatech.com",
+      "logoUrl": "/logos/ecopia-ai.png"
+    },
+    "Float Financial": {
+      "slug": "float-financial",
+      "domain": "floatfinancial.com",
+      "logoUrl": "/logos/float-financial.png"
+    },
+    "Klue": {
+      "slug": "klue",
+      "domain": "klue.com",
+      "logoUrl": "/logos/klue.png"
+    },
+    "AlayaCare": {
+      "slug": "alayacare",
+      "domain": "alayacare.com",
+      "logoUrl": "/logos/alayacare.png"
+    },
+    "Vendasta": {
+      "slug": "vendasta",
+      "domain": "vendasta.com",
+      "logoUrl": "/logos/vendasta.png"
+    },
+    "Vidyard": {
+      "slug": "vidyard",
+      "domain": "vidyard.com",
+      "logoUrl": "/logos/vidyard.png"
+    },
+    "Certn": {
+      "slug": "certn",
+      "domain": "certn.co",
+      "logoUrl": "/logos/certn.png"
+    },
+    "Kardium": {
+      "slug": "kardium",
+      "domain": "kardium.com",
+      "logoUrl": "/logos/kardium.png"
+    },
+    "Cyclic Materials": {
+      "slug": "cyclic-materials",
+      "domain": "cyclicmaterials.earth",
+      "logoUrl": "/logos/cyclic-materials.png"
+    },
+    "Eavor Technologies": {
+      "slug": "eavor",
+      "domain": "eavor.com",
+      "logoUrl": "/logos/eavor.png"
+    },
+    "GHGSat": {
+      "slug": "ghgsat",
+      "domain": "ghgsat.com",
+      "logoUrl": "/logos/ghgsat.png"
+    },
+    "Blackline Safety": {
+      "slug": "blackline-safety",
+      "domain": "blacklinesafety.com",
+      "logoUrl": "/logos/blackline-safety.png"
+    },
+    "Colab Software": {
+      "slug": "colab-software",
+      "domain": "colabsoftware.com",
+      "logoUrl": "/logos/colab-software.png"
+    },
+    "Spellbook": {
+      "slug": "spellbook",
+      "domain": "spellbook.legal",
+      "logoUrl": "/logos/spellbook.png"
+    },
+    "Clutch": {
+      "slug": "clutch",
+      "domain": "clutch.ca",
+      "logoUrl": "/logos/clutch.png"
+    },
+    "Electrovaya": {
+      "slug": "electrovaya",
+      "domain": "electrovaya.com",
+      "logoUrl": "/logos/electrovaya.png"
+    },
+    "Relay": {
+      "slug": "relay",
+      "domain": "relayfi.com",
+      "logoUrl": "/logos/relay.png"
+    }
+  }
+}

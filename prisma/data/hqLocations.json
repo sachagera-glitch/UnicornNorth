@@ -1,0 +1,870 @@
+{
+  "unicorns": {
+    "Nortel / BNR": {
+      "address": "3500 Carling Ave, Ottawa, ON K2H 8E9 (Historical Carling Campus)",
+      "geocodeQuery": "3500 Carling Ave, Ottawa, ON, Canada",
+      "lat": 45.354758,
+      "lng": -75.855667
+    },
+    "JDS Uniphase (JDSU)": {
+      "address": "3000 Merivale Rd, Ottawa, ON K2G 6N7 (Historical Ottawa HQ)",
+      "geocodeQuery": "3000 Merivale Rd, Ottawa, ON, Canada",
+      "lat": 45.29561,
+      "lng": -75.703877
+    },
+    "Shopify": {
+      "address": "151 O'Connor St, Ottawa, ON K2P 2L8",
+      "geocodeQuery": "151 O'Connor St, Ottawa, ON, Canada",
+      "lat": 45.41897,
+      "lng": -75.696593
+    },
+    "BlackBerry (RIM)": {
+      "address": "2200 University Ave E, Waterloo, ON N2K 0A7",
+      "geocodeQuery": "2200 University Ave E, Waterloo, ON, Canada",
+      "lat": 43.517106,
+      "lng": -80.513624
+    },
+    "Constellation Software": {
+      "address": "20 Adelaide St E, Suite 1200, Toronto, ON M5C 2T6",
+      "geocodeQuery": "20 Adelaide St E, Toronto, ON, Canada",
+      "lat": 43.650869,
+      "lng": -79.37766
+    },
+    "Celestica": {
+      "address": "5140 Yonge St, Suite 1900, Toronto, ON M2N 6L7",
+      "geocodeQuery": "5140 Yonge St, Toronto, ON, Canada",
+      "lat": 43.768498,
+      "lng": -79.413143
+    },
+    "CGI Inc.": {
+      "address": "1350 René-Lévesque Blvd W, Montréal, QC H3G 1T4",
+      "geocodeQuery": "1350 Boulevard Rene-Levesque Ouest, Montreal, QC, Canada",
+      "lat": 45.496235,
+      "lng": -73.572283
+    },
+    "360networks": {
+      "address": "1066 W Hastings St, Suite 1500, Vancouver, BC V6E 3X1 (Historical HQ)",
+      "geocodeQuery": "1066 W Hastings St, Vancouver, BC, Canada",
+      "lat": 49.287363,
+      "lng": -123.118872
+    },
+    "Digital Equipment (Canada)": {
+      "address": "100 Herzberg Rd, Kanata, ON K2K 2A6 (Historical Canadian HQ)",
+      "geocodeQuery": "100 Herzberg Rd, Kanata, ON, Canada",
+      "lat": 45.33353,
+      "lng": -75.895136
+    },
+    "Newbridge Networks": {
+      "address": "600 March Rd, Kanata, ON K2K 2E6 (Historical HQ)",
+      "geocodeQuery": "600 March Rd, Kanata, ON, Canada",
+      "lat": 45.349009,
+      "lng": -75.923357
+    },
+    "Lightspeed Commerce": {
+      "address": "700 Rue Saint-Antoine E, Suite 300, Montréal, QC H2Y 1A6",
+      "geocodeQuery": "700 Rue Saint-Antoine Est, Montreal, QC, Canada",
+      "lat": 45.512482,
+      "lng": -73.553213
+    },
+    "Nuvei": {
+      "address": "1100 René-Lévesque Blvd W, Suite 900, Montréal, QC H3B 4N4",
+      "geocodeQuery": "1100 Boulevard Rene-Levesque Ouest, Montreal, QC, Canada",
+      "lat": 45.498068,
+      "lng": -73.570235
+    },
+    "OpenText": {
+      "address": "275 Frank Tompa Dr, Waterloo, ON N2L 0A1",
+      "geocodeQuery": "275 Frank Tompa Dr, Waterloo, ON, Canada",
+      "lat": 43.476948,
+      "lng": -80.552995
+    },
+    "AbCellera Biologics": {
+      "address": "2215 Yukon St, Vancouver, BC V5Y 0A1",
+      "geocodeQuery": "2215 Yukon St, Vancouver, BC, Canada",
+      "lat": 49.265477,
+      "lng": -123.113141
+    },
+    "Xanadu": {
+      "address": "777 Bay St, 24th Floor, Toronto, ON M5G 2C8",
+      "geocodeQuery": "777 Bay St, Toronto, ON, Canada",
+      "lat": 43.660643,
+      "lng": -79.385382
+    },
+    "ATI Technologies": {
+      "address": "1 Commerce Valley Dr E, Markham, ON L3T 7X6 (Historical HQ)",
+      "geocodeQuery": "1 Commerce Valley Dr E, Markham, ON, Canada",
+      "lat": 43.838733,
+      "lng": -79.379639
+    },
+    "Hut 8 Corp": {
+      "address": "24 Duncan St, Suite 500, Toronto, ON M5V 2B8",
+      "geocodeQuery": "24 Duncan St, Toronto, ON, Canada",
+      "lat": 43.648428,
+      "lng": -79.388942
+    },
+    "Dapper Labs": {
+      "address": "600-565 Great Northern Way, Vancouver, BC V5T 0H8",
+      "geocodeQuery": "565 Great Northern Way, Vancouver, BC, Canada",
+      "lat": 49.267107,
+      "lng": -123.092146
+    },
+    "Cognos": {
+      "address": "3755 Riverside Dr, Ottawa, ON K1G 4K9 (Historical HQ)",
+      "geocodeQuery": "3755 Riverside Dr, Ottawa, ON, Canada",
+      "lat": 45.340331,
+      "lng": -75.690773
+    },
+    "Telesat": {
+      "address": "160 Elgin St, Suite 2100, Ottawa, ON K2P 2P7",
+      "geocodeQuery": "160 Elgin St, Ottawa, ON, Canada",
+      "lat": 45.419677,
+      "lng": -75.693288
+    },
+    "1Password": {
+      "address": "4711 Yonge St, 10th Floor, Toronto, ON M2N 6K8",
+      "geocodeQuery": "4711 Yonge St, Toronto, ON, Canada",
+      "lat": 43.759642,
+      "lng": -79.409876
+    },
+    "Telus International (TIXT)": {
+      "address": "510 W Georgia St, Floor 7, Vancouver, BC V6B 0M3",
+      "geocodeQuery": "510 W Georgia St, Vancouver, BC, Canada",
+      "lat": 49.281258,
+      "lng": -123.116936
+    },
+    "Cohere": {
+      "address": "171 John St, Suite 200, Toronto, ON M5T 1X3",
+      "geocodeQuery": "171 John St, Toronto, ON, Canada",
+      "lat": 43.650751,
+      "lng": -79.391101
+    },
+    "Hopper": {
+      "address": "5795 Ave de Gaspé, Suite 100, Montréal, QC H2S 2X3",
+      "geocodeQuery": "5795 Avenue de Gaspe, Montreal, QC, Canada",
+      "lat": 45.529646,
+      "lng": -73.599901
+    },
+    "MDS Nordion": {
+      "address": "447 March Rd, Ottawa, ON K2K 1X8 (Historical HQ)",
+      "geocodeQuery": "447 March Rd, Ottawa, ON, Canada",
+      "lat": 45.33977,
+      "lng": -75.918953
+    },
+    "Kinaxis": {
+      "address": "3199 Palladium Dr, Ottawa, ON K2T 0K9",
+      "geocodeQuery": "3199 Palladium Dr, Ottawa, ON, Canada",
+      "lat": 45.297531,
+      "lng": -75.943716
+    },
+    "Corel (Alludo)": {
+      "address": "1600 Carling Ave, Ottawa, ON K1Z 8R7",
+      "geocodeQuery": "1600 Carling Ave, Ottawa, ON, Canada",
+      "lat": 45.379921,
+      "lng": -75.745864
+    },
+    "PointClickCare": {
+      "address": "5570 Explorer Dr, Mississauga, ON L4W 0C4",
+      "geocodeQuery": "5570 Explorer Dr, Mississauga, ON, Canada",
+      "lat": 43.658137,
+      "lng": -79.610108
+    },
+    "Lumonics": {
+      "address": "105 Schneider Rd, Kanata, ON K2K 1Y3 (Historical HQ)",
+      "geocodeQuery": "105 Schneider Rd, Kanata, ON, Canada",
+      "lat": 45.341037,
+      "lng": -75.902476
+    },
+    "Wealthsimple": {
+      "address": "80 Spadina Ave, Suite 400, Toronto, ON M5V 2J4",
+      "geocodeQuery": "80 Spadina Ave, Toronto, ON, Canada",
+      "lat": 43.646057,
+      "lng": -79.395621
+    },
+    "SSENSE": {
+      "address": "333 Rue Chabanel O, Suite 900, Montréal, QC H2N 2E7",
+      "geocodeQuery": "333 Rue Chabanel Ouest, Montreal, QC, Canada",
+      "lat": 45.539604,
+      "lng": -73.654309
+    },
+    "Geotab": {
+      "address": "2440 Winston Park Dr, Oakville, ON L6H 7V2",
+      "geocodeQuery": "2440 Winston Park Dr, Oakville, ON, Canada",
+      "lat": 43.515717,
+      "lng": -79.683355
+    },
+    "EXFO": {
+      "address": "400 Ave Godin, Québec, QC G1M 2K2",
+      "geocodeQuery": "400 Avenue Godin, Quebec, QC, Canada",
+      "lat": 46.814522,
+      "lng": -71.271665
+    },
+    "LayerZero Labs": {
+      "address": "999 W Hastings St, Suite 1750, Vancouver, BC V6C 2W2",
+      "geocodeQuery": "999 W Hastings St, Vancouver, BC, Canada",
+      "lat": 49.287224,
+      "lng": -123.116061
+    },
+    "Blockstream": {
+      "address": "925 Blvd de Maisonneuve O, Suite 313, Montréal, QC H3A 0A5",
+      "geocodeQuery": "925 Boulevard de Maisonneuve Ouest, Montreal, QC, Canada",
+      "lat": 45.502629,
+      "lng": -73.573603
+    },
+    "Clio": {
+      "address": "300-4611 Canada Way, Burnaby, BC V5G 4X3",
+      "geocodeQuery": "4611 Canada Way, Burnaby, BC, Canada",
+      "lat": 49.254723,
+      "lng": -122.994961
+    },
+    "Waabi": {
+      "address": "440 Bathurst St, Toronto, ON M5T 2S6",
+      "geocodeQuery": "440 Bathurst St, Toronto, ON, Canada",
+      "lat": 43.65507,
+      "lng": -79.407595
+    },
+    "Verafin": {
+      "address": "18 Hebron Way, St. John's, NL A1A 0L9",
+      "geocodeQuery": "18 Hebron Way, St. John's, NL, Canada",
+      "lat": 47.617006,
+      "lng": -52.725648
+    },
+    "ApplyBoard": {
+      "address": "101 Frederick St, Suite 600, Kitchener, ON N2H 6R2",
+      "geocodeQuery": "101 Frederick St, Kitchener, ON, Canada",
+      "lat": 43.451086,
+      "lng": -80.484828
+    },
+    "MDA Space": {
+      "address": "9445 Airport Rd, Brampton, ON L6S 4J3",
+      "geocodeQuery": "9445 Airport Rd, Brampton, ON, Canada",
+      "lat": 43.75281,
+      "lng": -79.705892
+    },
+    "Tenstorrent": {
+      "address": "150 Ferrand Dr, Suite 901, Toronto, ON M3C 3E5",
+      "geocodeQuery": "150 Ferrand Dr, Toronto, ON, Canada",
+      "lat": 43.721053,
+      "lng": -79.332117
+    },
+    "Mitel": {
+      "address": "4000 Innovation Dr, Kanata, ON K2K 3K1",
+      "geocodeQuery": "4000 Innovation Dr, Kanata, ON, Canada",
+      "lat": 45.342695,
+      "lng": -75.929224
+    },
+    "Entrust": {
+      "address": "1000 Innovation Dr, Kanata, ON K2K 3E7 (Ottawa R&D HQ)",
+      "geocodeQuery": "1000 Innovation Dr, Kanata, ON, Canada",
+      "lat": 45.344594,
+      "lng": -75.924817
+    },
+    "Fullscript": {
+      "address": "360 Albert St, 2nd Floor, Ottawa, ON K1R 7X7",
+      "geocodeQuery": "360 Albert St, Ottawa, ON, Canada",
+      "lat": 45.418027,
+      "lng": -75.703856
+    },
+    "StackAdapt": {
+      "address": "200 Bay St, South Tower, Suite 2103, Toronto, ON M5J 2J1",
+      "geocodeQuery": "200 Bay St, Toronto, ON, Canada",
+      "lat": 43.6463,
+      "lng": -79.379754
+    },
+    "N-able": {
+      "address": "450 March Rd, 2nd Floor, Ottawa, ON K2K 3K2",
+      "geocodeQuery": "450 March Rd, Ottawa, ON, Canada",
+      "lat": 45.342232,
+      "lng": -75.915349
+    },
+    "Docebo": {
+      "address": "366 Adelaide St W, Suite 701, Toronto, ON M5V 1R9",
+      "geocodeQuery": "366 Adelaide St W, Toronto, ON, Canada",
+      "lat": 43.647294,
+      "lng": -79.394405
+    },
+    "Caseware": {
+      "address": "1 Toronto St, Suite 1400, Toronto, ON M5C 2V6",
+      "geocodeQuery": "1 Toronto St, Toronto, ON, Canada",
+      "lat": 43.649977,
+      "lng": -79.375681
+    },
+    "Meropost": {
+      "address": "180 University Ave, Suite 500, Toronto, ON M5H 0A2",
+      "geocodeQuery": "180 University Ave, Toronto, ON, Canada",
+      "lat": 43.649053,
+      "lng": -79.386155
+    },
+    "Valsoft Corp": {
+      "address": "7405 Trans-Canada Hwy, Suite 100, Saint-Laurent, QC H4T 1Z2",
+      "geocodeQuery": "7405 Autoroute Transcanadienne, Saint-Laurent, QC, Canada",
+      "lat": 45.489903,
+      "lng": -73.708985
+    },
+    "Plusgrade": {
+      "address": "2200 Rue Stanley, Suite 700, Montréal, QC H3A 1R6",
+      "geocodeQuery": "2200 Rue Stanley, Montreal, QC, Canada",
+      "lat": 45.50064,
+      "lng": -73.577021
+    },
+    "Clearco": {
+      "address": "33 Yonge St, Suite 1100, Toronto, ON M5E 1G4",
+      "geocodeQuery": "33 Yonge St, Toronto, ON, Canada",
+      "lat": 43.647568,
+      "lng": -79.376587
+    },
+    "SHL Systemhouse": {
+      "address": "50 O'Connor St, Suite 501, Ottawa, ON K1P 6L2 (Historical HQ)",
+      "geocodeQuery": "50 O'Connor St, Ottawa, ON, Canada",
+      "lat": 45.420835,
+      "lng": -75.699177
+    },
+    "Dye & Durham": {
+      "address": "25 York St, Suite 1100, Toronto, ON M5J 2V5",
+      "geocodeQuery": "25 York St, Toronto, ON, Canada",
+      "lat": 43.643432,
+      "lng": -79.381214
+    },
+    "Article": {
+      "address": "1010 Raymur Ave, Vancouver, BC V6A 3Z2",
+      "geocodeQuery": "1010 Raymur Ave, Vancouver, BC, Canada",
+      "lat": 49.275375,
+      "lng": -123.081809
+    },
+    "FGF Brands": {
+      "address": "1295 Ormont Dr, Toronto, ON M9L 2W6",
+      "geocodeQuery": "1295 Ormont Dr, Toronto, ON, Canada",
+      "lat": 43.763788,
+      "lng": -79.552022
+    },
+    "Tailscale": {
+      "address": "100 King St W, Suite 6200, Toronto, ON M5X 1B8 (Registered Office)",
+      "geocodeQuery": "100 King St W, Toronto, ON, Canada",
+      "lat": 43.648778,
+      "lng": -79.381714
+    },
+    "Ross Video": {
+      "address": "62 Auriga Dr, Ottawa, ON K2E 7W6 (Ottawa Campus; HQ in Iroquois, ON)",
+      "geocodeQuery": "62 Auriga Dr, Ottawa, ON, Canada",
+      "lat": 45.329753,
+      "lng": -75.709334
+    },
+    "Trulioo": {
+      "address": "114 E 4th Ave, Suite 400, Vancouver, BC V5T 1G2",
+      "geocodeQuery": "114 E 4th Ave, Vancouver, BC, Canada",
+      "lat": 49.267074,
+      "lng": -123.102124
+    },
+    "WiLAN": {
+      "address": "2625 Queensview Dr, Suite 201, Ottawa, ON K2B 8K2",
+      "geocodeQuery": "2625 Queensview Dr, Ottawa, ON, Canada",
+      "lat": 45.354417,
+      "lng": -75.785444
+    },
+    "Cority": {
+      "address": "121 King St W, Suite 810, Toronto, ON M5H 3T9",
+      "geocodeQuery": "121 King St W, Toronto, ON, Canada",
+      "lat": 43.647693,
+      "lng": -79.382988
+    },
+    "Global Relay": {
+      "address": "220 Cambie St, 2nd Floor, Vancouver, BC V6B 2M9",
+      "geocodeQuery": "220 Cambie St, Vancouver, BC, Canada",
+      "lat": 49.283983,
+      "lng": -123.108635
+    },
+    "Jobber": {
+      "address": "10520 Jasper Ave, Suite 1000, Edmonton, AB T5J 1Z7",
+      "geocodeQuery": "10520 Jasper Ave, Edmonton, AB, Canada",
+      "lat": 53.541368,
+      "lng": -113.501659
+    },
+    "Nexii": {
+      "address": "1455 W Georgia St, Suite 200, Vancouver, BC V6G 2T3 (Historical HQ)",
+      "geocodeQuery": "1455 W Georgia St, Vancouver, BC, Canada",
+      "lat": 49.289804,
+      "lng": -123.128917
+    },
+    "Paper Education": {
+      "address": "279 Rue Sherbrooke O, Suite 410, Montréal, QC H2X 1Y2",
+      "geocodeQuery": "279 Rue Sherbrooke Ouest, Montreal, QC, Canada",
+      "lat": 45.508938,
+      "lng": -73.571194
+    },
+    "Converge Technology Solutions": {
+      "address": "161 Bay St, Suite 2325, Toronto, ON M5J 2S1",
+      "geocodeQuery": "161 Bay St, Toronto, ON, Canada",
+      "lat": 43.646528,
+      "lng": -79.378779
+    },
+    "Magnet Forensics": {
+      "address": "2220 University Ave E, Suite 300, Waterloo, ON N2K 0A8",
+      "geocodeQuery": "2220 University Ave E, Waterloo, ON, Canada",
+      "lat": 43.515959,
+      "lng": -80.512402
+    },
+    "Assent": {
+      "address": "525 Coventry Rd, Ottawa, ON K1K 2C5",
+      "geocodeQuery": "525 Coventry Rd, Ottawa, ON, Canada",
+      "lat": 45.422372,
+      "lng": -75.643223
+    },
+    "Jane Software": {
+      "address": "138 13th St E, Suite 500, North Vancouver, BC V7L 0E5",
+      "geocodeQuery": "138 13th St E, North Vancouver, BC, Canada",
+      "lat": 49.319878,
+      "lng": -123.071358
+    },
+    "Zarlink": {
+      "address": "400 March Rd, Kanata, ON K2K 3H4 (Historical HQ)",
+      "geocodeQuery": "400 March Rd, Kanata, ON, Canada",
+      "lat": 45.340794,
+      "lng": -75.912868
+    },
+    "Thinkific": {
+      "address": "369 Terminal Ave, Suite 400, Vancouver, BC V6A 4C4",
+      "geocodeQuery": "369 Terminal Ave, Vancouver, BC, Canada",
+      "lat": 49.272259,
+      "lng": -123.094602
+    },
+    "Ada": {
+      "address": "371 Front St W, Suite 314, Toronto, ON M5V 3S8",
+      "geocodeQuery": "371 Front St W, Toronto, ON, Canada",
+      "lat": 43.643068,
+      "lng": -79.392261
+    },
+    "Fulcrum (Hummingbird)": {
+      "address": "785 Carling Ave, Ottawa, ON K1S 5H4 (Historical Ottawa HQ)",
+      "geocodeQuery": "785 Carling Ave, Ottawa, ON, Canada",
+      "lat": 45.398544,
+      "lng": -75.706723
+    },
+    "eSentire": {
+      "address": "451 Phillip St, Suite 131, Waterloo, ON N2L 3X2",
+      "geocodeQuery": "451 Phillip St, Waterloo, ON, Canada",
+      "lat": 43.482649,
+      "lng": -80.543571
+    },
+    "Hootsuite": {
+      "address": "111 E 5th Ave, Vancouver, BC V5T 4L1",
+      "geocodeQuery": "111 E 5th Ave, Vancouver, BC, Canada",
+      "lat": 49.266683,
+      "lng": -123.101959
+    },
+    "Kik": {
+      "address": "420 Weber St N, Suite I, Waterloo, ON N2L 4E7 (Historical HQ)",
+      "geocodeQuery": "420 Weber St N, Waterloo, ON, Canada",
+      "lat": 43.485718,
+      "lng": -80.52886
+    },
+    "Prophix": {
+      "address": "350 Burnhamthorpe Rd W, Suite 1000, Mississauga, ON L5B 3J1",
+      "geocodeQuery": "350 Burnhamthorpe Rd W, Mississauga, ON, Canada",
+      "lat": 43.585458,
+      "lng": -79.643853
+    },
+    "BlueCat Networks": {
+      "address": "4100 Yonge St, 3rd Floor, Toronto, ON M2P 2B5",
+      "geocodeQuery": "4100 Yonge St, Toronto, ON, Canada",
+      "lat": 43.745989,
+      "lng": -79.408107
+    },
+    "SOTI": {
+      "address": "5770 Hurontario St, Suite 1100, Mississauga, ON L5R 3G5",
+      "geocodeQuery": "5770 Hurontario St, Mississauga, ON, Canada",
+      "lat": 43.620793,
+      "lng": -79.674577
+    },
+    "Semios": {
+      "address": "34 W 7th Ave, Suite 201, Vancouver, BC V5Y 1L6",
+      "geocodeQuery": "34 W 7th Ave, Vancouver, BC, Canada",
+      "lat": 49.264428,
+      "lng": -123.10591
+    },
+    "Svante": {
+      "address": "8800 Glenlyon Pkwy, Burnaby, BC V5J 5M3",
+      "geocodeQuery": "8800 Glenlyon Pkwy, Burnaby, BC, Canada",
+      "lat": 49.201028,
+      "lng": -123.008571
+    },
+    "Visier": {
+      "address": "858 Beatty St, Suite 200, Vancouver, BC V6B 1C1",
+      "geocodeQuery": "858 Beatty St, Vancouver, BC, Canada",
+      "lat": 49.27663,
+      "lng": -123.114539
+    },
+    "FreshBooks": {
+      "address": "1655 Dupont St, Suite 250, Toronto, ON M6P 3T1",
+      "geocodeQuery": "1655 Dupont St, Toronto, ON, Canada",
+      "lat": 43.664127,
+      "lng": -79.456079
+    },
+    "Benevity": {
+      "address": "611 Meredith Rd NE, Suite 700, Calgary, AB T2E 2W5",
+      "geocodeQuery": "611 Meredith Rd NE, Calgary, AB, Canada",
+      "lat": 51.051648,
+      "lng": -114.051014
+    },
+    "Axelar": {
+      "address": "Toronto, ON (Distributed / Remote-first HQ)",
+      "geocodeQuery": "King St W & Bay St, Toronto, ON, Canada",
+      "lat": 43.648641,
+      "lng": -79.380272
+    },
+    "Neo Financial": {
+      "address": "200 8 Ave SW, Suite 400, Calgary, AB T2P 1B5",
+      "geocodeQuery": "200 8 Ave SW, Calgary, AB, Canada",
+      "lat": 51.045748,
+      "lng": -114.066088
+    },
+    "Coveo": {
+      "address": "3175 Chemin des Quatre-Bourgeois, Suite 200, Québec, QC G1W 2K7",
+      "geocodeQuery": "3175 Chemin des Quatre-Bourgeois, Quebec, QC, Canada",
+      "lat": 46.767531,
+      "lng": -71.3096
+    },
+    "Vena Solutions": {
+      "address": "2 Fraser Ave, Suite 200, Toronto, ON M6K 1Y6",
+      "geocodeQuery": "2 Fraser Ave, Toronto, ON, Canada",
+      "lat": 43.635417,
+      "lng": -79.423935
+    },
+    "Vention": {
+      "address": "4767 Rue Dagenais, Montréal, QC H4C 1L8",
+      "geocodeQuery": "4767 Rue Dagenais, Montreal, QC, Canada",
+      "lat": 45.472558,
+      "lng": -73.590474
+    },
+    "Koho Financial": {
+      "address": "510 W Georgia St, Vancouver, BC V6B 0M3 (Founded in Vancouver)",
+      "geocodeQuery": "510 W Georgia St, Vancouver, BC, Canada",
+      "lat": 49.281258,
+      "lng": -123.116936
+    },
+    "Dragonwave": {
+      "address": "600-411 Legget Dr, Kanata, ON K2K 3C9 (Historical HQ)",
+      "geocodeQuery": "411 Legget Dr, Kanata, ON, Canada",
+      "lat": 45.344339,
+      "lng": -75.910916
+    },
+    "GaN Systems": {
+      "address": "1145 Innovation Dr, Suite 101, Ottawa, ON K2K 3G8 (Historical HQ)",
+      "geocodeQuery": "1145 Innovation Dr, Ottawa, ON, Canada",
+      "lat": 45.344122,
+      "lng": -75.922781
+    },
+    "League": {
+      "address": "225 King St W, Suite 800, Toronto, ON M5V 3M2",
+      "geocodeQuery": "225 King St W, Toronto, ON, Canada",
+      "lat": 43.646717,
+      "lng": -79.388224
+    },
+    "WELL Health": {
+      "address": "550-375 Water St, Vancouver, BC V6B 5C6",
+      "geocodeQuery": "375 Water St, Vancouver, BC, Canada",
+      "lat": 49.284897,
+      "lng": -123.110558
+    },
+    "Prodigy Education": {
+      "address": "2289 Fairview St, Suite 425, Burlington, ON L7R 2E3",
+      "geocodeQuery": "2289 Fairview St, Burlington, ON, Canada",
+      "lat": 43.343894,
+      "lng": -79.803424
+    },
+    "TouchBistro": {
+      "address": "85 Richmond St W, Suite 200, Toronto, ON M5H 2C9",
+      "geocodeQuery": "85 Richmond St W, Toronto, ON, Canada",
+      "lat": 43.650575,
+      "lng": -79.38295
+    },
+    "GeoComply": {
+      "address": "545 Robson St, 2nd Floor, Vancouver, BC V6B 1A6",
+      "geocodeQuery": "545 Robson St, Vancouver, BC, Canada",
+      "lat": 49.280481,
+      "lng": -123.118028
+    },
+    "Figment": {
+      "address": "545 King St W, Toronto, ON M5V 1M1",
+      "geocodeQuery": "545 King St W, Toronto, ON, Canada",
+      "lat": 43.644332,
+      "lng": -79.398784
+    },
+    "LeddarTech": {
+      "address": "4535 Blvd Wilfrid-Hamel, Suite 240, Québec, QC G1P 2J7",
+      "geocodeQuery": "4535 Boulevard Wilfrid-Hamel, Quebec, QC, Canada",
+      "lat": 46.805762,
+      "lng": -71.322865
+    },
+    "Banyon Software": {
+      "address": "Toronto, ON (Decentralized HQ)",
+      "geocodeQuery": "Bay St & Front St W, Toronto, ON, Canada",
+      "lat": 43.646052,
+      "lng": -79.379144
+    },
+    "Farmers Edge": {
+      "address": "25 Rothwell Rd, Winnipeg, MB R3P 2M5",
+      "geocodeQuery": "25 Rothwell Rd, Winnipeg, MB, Canada",
+      "lat": 49.831644,
+      "lng": -97.207832
+    },
+    "Copperleaf Technologies": {
+      "address": "2920 Virtual Way, Suite 140, Vancouver, BC V5M 0C4",
+      "geocodeQuery": "2920 Virtual Way, Vancouver, BC, Canada",
+      "lat": 49.260965,
+      "lng": -123.043517
+    },
+    "Nord Quantique": {
+      "address": "1950 Rue Roy, Sherbrooke, QC J1K 1B7",
+      "geocodeQuery": "1950 Rue Roy, Sherbrooke, QC, Canada",
+      "lat": 45.389758,
+      "lng": -71.922168
+    },
+    "Photonic": {
+      "address": "169 Golden Dr, Unit 2, Coquitlam, BC V3K 6T1",
+      "geocodeQuery": "169 Golden Dr, Coquitlam, BC, Canada",
+      "lat": 49.233827,
+      "lng": -122.821209
+    },
+    "Turbopuffer": {
+      "address": "47 Park Ave, Ottawa, ON K2P 1B1",
+      "geocodeQuery": "47 Park Ave, Ottawa, ON, Canada",
+      "lat": 45.414264,
+      "lng": -75.685235
+    },
+    "Beacon Software": {
+      "address": "2 Bloor St W, Suite 1504, Toronto, ON M4W 3E2",
+      "geocodeQuery": "2 Bloor St W, Toronto, ON, Canada",
+      "lat": 43.670388,
+      "lng": -79.387067
+    },
+    "Nesto": {
+      "address": "2200 Rue Stanley, Montréal, QC H3A 1R6",
+      "geocodeQuery": "2200 Rue Stanley, Montreal, QC, Canada",
+      "lat": 45.50064,
+      "lng": -73.577021
+    },
+    "Calian Group": {
+      "address": "770 Palladium Dr, 4th Floor, Ottawa, ON K2V 1C8",
+      "geocodeQuery": "770 Palladium Dr, Ottawa, ON, Canada",
+      "lat": 45.298498,
+      "lng": -75.921656
+    },
+    "Ranovus": {
+      "address": "11 Hines Rd, Suite 101, Ottawa, ON K2K 2X1",
+      "geocodeQuery": "11 Hines Rd, Ottawa, ON, Canada",
+      "lat": 45.341758,
+      "lng": -75.92336
+    },
+    "Eddyfi Technologies": {
+      "address": "3425 Rue Pierre-Ardouin, Québec, QC G1P 0B3",
+      "geocodeQuery": "3425 Rue Pierre-Ardouin, Quebec, QC, Canada",
+      "lat": 46.811543,
+      "lng": -71.33403
+    },
+    "UniUni": {
+      "address": "10851 Shellbridge Way, Suite 100, Richmond, BC V6X 2W8",
+      "geocodeQuery": "10851 Shellbridge Way, Richmond, BC, Canada",
+      "lat": 49.187932,
+      "lng": -123.105183
+    },
+    "Super.com": {
+      "address": "Downtown Toronto, ON (Founded in Toronto)",
+      "geocodeQuery": "Spadina Ave & King St W, Toronto, ON, Canada",
+      "lat": 43.645444,
+      "lng": -79.395147
+    },
+    "CoolIT Systems": {
+      "address": "115 Quarry Park Rd SE, Suite 200, Calgary, AB T2C 5G9",
+      "geocodeQuery": "115 Quarry Park Rd SE, Calgary, AB, Canada",
+      "lat": 50.960084,
+      "lng": -114.008723
+    },
+    "Miovision": {
+      "address": "137 Glasgow St, Suite 110, Kitchener, ON N2G 4X8",
+      "geocodeQuery": "137 Glasgow St, Kitchener, ON, Canada",
+      "lat": 43.451275,
+      "lng": -80.513375
+    },
+    "Solink": {
+      "address": "390 March Rd, Suite 110, Ottawa, ON K2K 0G7",
+      "geocodeQuery": "390 March Rd, Ottawa, ON, Canada",
+      "lat": 45.340565,
+      "lng": -75.910397
+    },
+    "Clarity (formerly Hiive)": {
+      "address": "980 Howe St, Suite 700, Vancouver, BC V6Z 0C8",
+      "geocodeQuery": "980 Howe St, Vancouver, BC, Canada",
+      "lat": 49.279992,
+      "lng": -123.123326
+    },
+    "Propel Holdings": {
+      "address": "69 Yonge St, Suite 1500, Toronto, ON M5E 1K3",
+      "geocodeQuery": "69 Yonge St, Toronto, ON, Canada",
+      "lat": 43.648928,
+      "lng": -79.377536
+    },
+    "Hostaway": {
+      "address": "111 Queen St E, Toronto, ON M5C 1S2",
+      "geocodeQuery": "111 Queen St E, Toronto, ON, Canada",
+      "lat": 43.65324,
+      "lng": -79.374502
+    },
+    "Blue J": {
+      "address": "225 King St W, Suite 1405, Toronto, ON M5V 3M2",
+      "geocodeQuery": "225 King St W, Toronto, ON, Canada",
+      "lat": 43.646717,
+      "lng": -79.388224
+    },
+    "Taalas": {
+      "address": "5 Embla St, Toronto, ON M3C 2G9",
+      "geocodeQuery": "5 Embla St, Toronto, ON, Canada",
+      "lat": 43.72838,
+      "lng": -79.343892
+    },
+    "Kepler Communications": {
+      "address": "196 Spadina Ave, Suite 400, Toronto, ON M5T 2C2",
+      "geocodeQuery": "196 Spadina Ave, Toronto, ON, Canada",
+      "lat": 43.650133,
+      "lng": -79.397374
+    }
+  },
+  "cusp": {
+    "Solace": {
+      "address": "4000 Innovation Dr, 3rd Floor, Ottawa, ON K2K 3K1",
+      "geocodeQuery": "4000 Innovation Dr, Kanata, ON, Canada",
+      "lat": 45.342695,
+      "lng": -75.929224
+    },
+    "Mindbridge.ai": {
+      "address": "80 Aberdeen St, Suite 400, Ottawa, ON K1S 5R5",
+      "geocodeQuery": "80 Aberdeen St, Ottawa, ON, Canada",
+      "lat": 45.400793,
+      "lng": -75.710543
+    },
+    "Dominion Dynamics": {
+      "address": "103A Schneider Rd, Unit 2, Kanata, ON K2K 1Y3",
+      "geocodeQuery": "103 Schneider Rd, Kanata, ON, Canada",
+      "lat": 45.339573,
+      "lng": -75.901207
+    },
+    "Field Effect Software": {
+      "address": "979 Bank St, Suite 400, Ottawa, ON K1S 5K5",
+      "geocodeQuery": "979 Bank St, Ottawa, ON, Canada",
+      "lat": 45.398465,
+      "lng": -75.685383
+    },
+    "Subterra": {
+      "address": "181 Bay St, Brookfield Place, Toronto, ON M5J 2T3",
+      "geocodeQuery": "181 Bay St, Toronto, ON, Canada",
+      "lat": 43.647223,
+      "lng": -79.379374
+    },
+    "Salt XC": {
+      "address": "99 Atlantic Ave, 5th Floor, Toronto, ON M6K 3J8",
+      "geocodeQuery": "99 Atlantic Ave, Toronto, ON, Canada",
+      "lat": 43.638865,
+      "lng": -79.420497
+    },
+    "Ecopia AI": {
+      "address": "101 College St, Suite 440, Toronto, ON M5G 1L7",
+      "geocodeQuery": "101 College St, Toronto, ON, Canada",
+      "lat": 43.659804,
+      "lng": -79.388788
+    },
+    "Float Financial": {
+      "address": "119 Spadina Ave, Suite 1000, Toronto, ON M5V 2L1",
+      "geocodeQuery": "119 Spadina Ave, Toronto, ON, Canada",
+      "lat": 43.64709,
+      "lng": -79.39541
+    },
+    "Klue": {
+      "address": "777 Hornby St, Suite 1600, Vancouver, BC V6Z 1S4",
+      "geocodeQuery": "777 Hornby St, Vancouver, BC, Canada",
+      "lat": 49.28294,
+      "lng": -123.121892
+    },
+    "AlayaCare": {
+      "address": "4200 Blvd Saint-Laurent, Suite 800, Montréal, QC H2W 2R2",
+      "geocodeQuery": "4200 Boulevard Saint-Laurent, Montreal, QC, Canada",
+      "lat": 45.517902,
+      "lng": -73.582321
+    },
+    "Vendasta": {
+      "address": "410 22nd St E, 15th Floor, Saskatoon, SK S7K 5T6",
+      "geocodeQuery": "410 22nd St E, Saskatoon, SK, Canada",
+      "lat": 52.128382,
+      "lng": -106.659707
+    },
+    "Vidyard": {
+      "address": "8 Queen St N, Suite 300, Kitchener, ON N2H 2G8",
+      "geocodeQuery": "8 Queen St N, Kitchener, ON, Canada",
+      "lat": 43.450426,
+      "lng": -80.489153
+    },
+    "Certn": {
+      "address": "838 Fort St, Victoria, BC V8W 1H8",
+      "geocodeQuery": "838 Fort St, Victoria, BC, Canada",
+      "lat": 48.424403,
+      "lng": -123.360884
+    },
+    "Kardium": {
+      "address": "8518 Glenlyon Pkwy, Suite 155, Burnaby, BC V5J 0B6",
+      "geocodeQuery": "8518 Glenlyon Pkwy, Burnaby, BC, Canada",
+      "lat": 49.207363,
+      "lng": -123.0082
+    },
+    "Cyclic Materials": {
+      "address": "70 Bond St, Suite 400, Toronto, ON M5B 1X3",
+      "geocodeQuery": "70 Bond St, Toronto, ON, Canada",
+      "lat": 43.65542,
+      "lng": -79.378266
+    },
+    "Eavor Technologies": {
+      "address": "214 11 Ave SW, Suite 1100, Calgary, AB T2R 0K1",
+      "geocodeQuery": "214 11 Ave SW, Calgary, AB, Canada",
+      "lat": 51.042744,
+      "lng": -114.066788
+    },
+    "GHGSat": {
+      "address": "1130 Rue Sherbrooke O, 15th Floor, Montréal, QC H3A 2M8",
+      "geocodeQuery": "1130 Rue Sherbrooke Ouest, Montreal, QC, Canada",
+      "lat": 45.50118,
+      "lng": -73.57677
+    },
+    "Blackline Safety": {
+      "address": "803 24 Ave SE, Unit 100, Calgary, AB T2G 1P5",
+      "geocodeQuery": "803 24 Ave SE, Calgary, AB, Canada",
+      "lat": 51.032031,
+      "lng": -114.045085
+    },
+    "Colab Software": {
+      "address": "251 E White Hills Rd, St. John's, NL A1A 5N8",
+      "geocodeQuery": "251 E White Hills Rd, St. John's, NL, Canada",
+      "lat": 47.600786,
+      "lng": -52.684279
+    },
+    "Spellbook": {
+      "address": "99 Airport Rd, Suite 101, St. John's, NL A1A 4Y3",
+      "geocodeQuery": "99 Airport Rd, St. John's, NL, Canada",
+      "lat": 47.606485,
+      "lng": -52.743123
+    },
+    "Clutch": {
+      "address": "60 Adelaide St E, Toronto, ON M5C 3E4",
+      "geocodeQuery": "60 Adelaide St E, Toronto, ON, Canada",
+      "lat": 43.651227,
+      "lng": -79.375831
+    },
+    "Electrovaya": {
+      "address": "6688 Kitimat Rd, Mississauga, ON L5N 1P8",
+      "geocodeQuery": "6688 Kitimat Rd, Mississauga, ON, Canada",
+      "lat": 43.60384,
+      "lng": -79.738197
+    },
+    "Relay": {
+      "address": "60 Adelaide St E, Suite 700, Toronto, ON M5C 3E4",
+      "geocodeQuery": "60 Adelaide St E, Toronto, ON, Canada",
+      "lat": 43.651227,
+      "lng": -79.375831
+    }
+  }
+}

@@ -66,6 +66,7 @@ const SECTOR_MAPPING: Record<string, string> = {
   "AI Hardware": "AI",
   "Industrial AI": "AI",
   "AI/Search": "AI",
+  "AI Rollup": "AI",
   "Web3": "Web3",
   "Social/Web3": "Web3",
   "Fintech": "Fintech",

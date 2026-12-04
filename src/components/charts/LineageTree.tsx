@@ -318,6 +318,7 @@ export default function LineageTree({ data, onNodeClick, activeRootKey = "shopif
         {layout.nodes.map((node) => {
           const isUni = node.isUnicorn;
           const isAcquired = node.status === 'acquired';
+          const isClosed = node.status === 'closed';
           const cat = node.category || (node.relationship === 'Alumni Startup' ? 'alumni' : (node.relationship?.includes('Investment') ? 'strategic_partner' : 'other'));
 
           let fill: string;
@@ -331,7 +332,12 @@ export default function LineageTree({ data, onNodeClick, activeRootKey = "shopif
             stroke = isShopify ? (node.unicornRegion === 'Canadian' ? "#F59E0B" : "#3B82F6") : "#F59E0B";
             textCol = "#FFFFFF";
             subCol = isShopify ? (node.unicornRegion === 'Canadian' ? "#FCD34D" : "#93C5FD") : "#FCD34D";
-          } else if (cat === 'lead_investment') {
+          } else if (isClosed) {
+            fill = "#F1F5F9";
+            stroke = "#94A3B8";
+            textCol = "#475569";
+            subCol = "#64748B";
+          } else if (cat === 'lead_investment' || cat === 'vc_fund') {
             fill = "#ECFDF5";
             stroke = "#059669";
             textCol = "#064E3B";
@@ -341,7 +347,7 @@ export default function LineageTree({ data, onNodeClick, activeRootKey = "shopif
             stroke = "#EA580C";
             textCol = "#9A3412";
             subCol = "#C2410C";
-          } else if (cat === 'strategic_partner') {
+          } else if (cat === 'strategic_partner' || cat === 'institute') {
             fill = "#EFF6FF";
             stroke = "#2563EB";
             textCol = "#1E3A8A";
@@ -352,6 +358,19 @@ export default function LineageTree({ data, onNodeClick, activeRootKey = "shopif
             textCol = "var(--navy)";
             subCol = "var(--slate-light)";
           }
+
+          const categorySubLabel =
+            node.category === 'lead_investment'
+              ? 'LEAD INVESTOR'
+              : node.category === 'vc_fund'
+                ? 'ALUMNI VC FUND'
+                : node.category === 'institute'
+                  ? 'ALUMNI INSTITUTE'
+                  : node.category === 'alumni'
+                    ? 'ALUMNI STARTUP'
+                    : node.category === 'strategic_partner'
+                      ? 'VENTURES PARTNER'
+                      : node.relationship || 'ENTITY';
 
           return (
             <g
@@ -368,25 +387,28 @@ export default function LineageTree({ data, onNodeClick, activeRootKey = "shopif
                 fill={fill}
                 stroke={stroke}
                 strokeWidth={isUni ? "2" : "1.25"}
-                strokeDasharray={isAcquired ? "3 3" : "none"}
+                strokeDasharray={isClosed ? "2 2" : isAcquired ? "3 3" : "none"}
                 style={{ filter: isUni ? (activeRootKey === 'shopify' ? (node.unicornRegion === 'Canadian' ? "drop-shadow(0 2px 8px rgba(245, 158, 11, 0.35))" : "drop-shadow(0 2px 8px rgba(59, 130, 246, 0.35))") : "drop-shadow(0 2px 8px rgba(245, 158, 11, 0.35))") : "drop-shadow(0 1px 3px rgba(0,0,0,0.06))" }}
               />
               <text x="10" y="19" style={{ fontFamily: "'Inter',sans-serif", fontSize: "11px", fontWeight: 700, fill: textCol }}>
                 {node.name.length > 20 ? node.name.substring(0, 18) + "…" : node.name}
               </text>
               <text x="10" y="33" style={{ fontFamily: "'Roboto Mono'", fontSize: "8px", fill: subCol }}>
-                {node.year || "—"} · {node.category === 'lead_investment' ? 'LEAD INVESTOR' : (node.category === 'alumni' ? 'ALUMNI STARTUP' : (node.category === 'strategic_partner' ? 'VENTURES PARTNER' : (node.relationship || 'ENTITY')))}
+                {node.year || "—"} · {categorySubLabel}
               </text>
               <text x="10" y="44" style={{ fontFamily: "'Inter',sans-serif", fontSize: "7.5px", fill: subCol, opacity: 0.8 }}>
                 {node.description ? (node.description.length > 28 ? node.description.substring(0, 26) + "…" : node.description) : ""}
               </text>
               {isUni && (
                 <text x={NODE_W - 6} y="15" textAnchor="end" style={{ fontSize: "9.5px", fill: activeRootKey === 'shopify' && node.unicornRegion !== 'Canadian' ? "#3B82F6" : "#F59E0B", fontWeight: "bold" }}>
-                  {activeRootKey === 'shopify' ? (node.unicornRegion === 'Canadian' ? '★ 🇨🇦' : '★ 🇺🇸') : '★'}
+                  {activeRootKey === 'shopify' ? (node.unicornRegion === 'Canadian' ? '★ 🇨🇦' : '★ 🇺🇸') : activeRootKey === 'blackberry' ? '★ 🇨🇦' : '★'}
                 </text>
               )}
               {isAcquired && (
                 <text x={NODE_W - 8} y={NODE_H - 8} textAnchor="end" style={{ fontSize: "7.5px", fill: "#7C3AED", fontWeight: 700 }}>[ACQ]</text>
+              )}
+              {isClosed && (
+                <text x={NODE_W - 8} y={NODE_H - 8} textAnchor="end" style={{ fontSize: "7.5px", fill: "#64748B", fontWeight: 700 }}>[CLOSED]</text>
               )}
             </g>
           );
@@ -401,35 +423,62 @@ export default function LineageTree({ data, onNodeClick, activeRootKey = "shopif
         display: "flex", gap: "0.9rem", fontSize: "0.65rem", flexWrap: "wrap",
         fontFamily: "'Roboto Mono'", boxShadow: "0 2px 10px rgba(0,0,0,0.08)", zIndex: 10
       }}>
-        {activeRootKey === 'shopify' ? (
+        {activeRootKey === 'blackberry' ? (
           <>
             <div style={{ display: "flex", alignItems: "center", gap: "0.35rem" }}>
               <div style={{ width: "12px", height: "12px", background: "#0F172A", border: "1.5px solid #F59E0B", borderRadius: "3px" }} />
               <span style={{ fontWeight: 700, color: "var(--navy)" }}>★ 🇨🇦 Canadian Unicorn</span>
             </div>
             <div style={{ display: "flex", alignItems: "center", gap: "0.35rem" }}>
-              <div style={{ width: "12px", height: "12px", background: "#0F172A", border: "1.5px solid #3B82F6", borderRadius: "3px" }} />
-              <span style={{ fontWeight: 600 }}>★ 🇺🇸 US/Global Unicorn</span>
+              <div style={{ width: "12px", height: "12px", background: "#FFF7ED", border: "1.5px solid #EA580C", borderRadius: "3px" }} />
+              <span>Alumni Startup</span>
+            </div>
+            <div style={{ display: "flex", alignItems: "center", gap: "0.35rem" }}>
+              <div style={{ width: "12px", height: "12px", background: "#EFF6FF", border: "1.5px solid #2563EB", borderRadius: "3px" }} />
+              <span>Research Institute</span>
+            </div>
+            <div style={{ display: "flex", alignItems: "center", gap: "0.35rem" }}>
+              <div style={{ width: "12px", height: "12px", background: "#ECFDF5", border: "1.5px solid #059669", borderRadius: "3px" }} />
+              <span>Alumni VC Fund</span>
+            </div>
+            <div style={{ display: "flex", alignItems: "center", gap: "0.35rem" }}>
+              <div style={{ width: "12px", height: "12px", background: "#F1F5F9", border: "1.5px dashed #94A3B8", borderRadius: "3px" }} />
+              <span>Closed</span>
             </div>
           </>
         ) : (
-          <div style={{ display: "flex", alignItems: "center", gap: "0.35rem" }}>
-            <div style={{ width: "12px", height: "12px", background: "#0F172A", border: "1.5px solid #F59E0B", borderRadius: "3px" }} />
-            <span style={{ fontWeight: 700, color: "var(--navy)" }}>★ Unicorn-Class</span>
-          </div>
+          <>
+            {activeRootKey === 'shopify' ? (
+              <>
+                <div style={{ display: "flex", alignItems: "center", gap: "0.35rem" }}>
+                  <div style={{ width: "12px", height: "12px", background: "#0F172A", border: "1.5px solid #F59E0B", borderRadius: "3px" }} />
+                  <span style={{ fontWeight: 700, color: "var(--navy)" }}>★ 🇨🇦 Canadian Unicorn</span>
+                </div>
+                <div style={{ display: "flex", alignItems: "center", gap: "0.35rem" }}>
+                  <div style={{ width: "12px", height: "12px", background: "#0F172A", border: "1.5px solid #3B82F6", borderRadius: "3px" }} />
+                  <span style={{ fontWeight: 600 }}>★ 🇺🇸 US/Global Unicorn</span>
+                </div>
+              </>
+            ) : (
+              <div style={{ display: "flex", alignItems: "center", gap: "0.35rem" }}>
+                <div style={{ width: "12px", height: "12px", background: "#0F172A", border: "1.5px solid #F59E0B", borderRadius: "3px" }} />
+                <span style={{ fontWeight: 700, color: "var(--navy)" }}>★ Unicorn-Class</span>
+              </div>
+            )}
+            <div style={{ display: "flex", alignItems: "center", gap: "0.35rem" }}>
+              <div style={{ width: "12px", height: "12px", background: "#FFF7ED", border: "1.5px solid #EA580C", borderRadius: "3px" }} />
+              <span>Alumni Founded (2+ Yrs)</span>
+            </div>
+            <div style={{ display: "flex", alignItems: "center", gap: "0.35rem" }}>
+              <div style={{ width: "12px", height: "12px", background: "#EFF6FF", border: "1.5px solid #2563EB", borderRadius: "3px" }} />
+              <span>Ventures Partner</span>
+            </div>
+            <div style={{ display: "flex", alignItems: "center", gap: "0.35rem" }}>
+              <div style={{ width: "12px", height: "12px", background: "#ECFDF5", border: "1.5px solid #059669", borderRadius: "3px" }} />
+              <span>Alumni/Exec Lead Investor</span>
+            </div>
+          </>
         )}
-        <div style={{ display: "flex", alignItems: "center", gap: "0.35rem" }}>
-          <div style={{ width: "12px", height: "12px", background: "#FFF7ED", border: "1.5px solid #EA580C", borderRadius: "3px" }} />
-          <span>Alumni Founded (2+ Yrs)</span>
-        </div>
-        <div style={{ display: "flex", alignItems: "center", gap: "0.35rem" }}>
-          <div style={{ width: "12px", height: "12px", background: "#EFF6FF", border: "1.5px solid #2563EB", borderRadius: "3px" }} />
-          <span>Ventures Partner</span>
-        </div>
-        <div style={{ display: "flex", alignItems: "center", gap: "0.35rem" }}>
-          <div style={{ width: "12px", height: "12px", background: "#ECFDF5", border: "1.5px solid #059669", borderRadius: "3px" }} />
-          <span>Alumni/Exec Lead Investor</span>
-        </div>
         <div className="hidden-mobile" style={{ color: "var(--slate-light)", borderLeft: "1px solid var(--border)", paddingLeft: "0.75rem" }}>Drag to pan · Scroll to zoom</div>
       </div>
     </div>

@@ -5,9 +5,10 @@ import { type UnicornRow, type CmaMetadataRow } from "@/types";
 interface Props {
   unicorns: UnicornRow[];
   cmaMetadata: CmaMetadataRow[];
+  onSelectHub?: (cma: string) => void;
 }
 
-export default function CmaAggregates({ unicorns, cmaMetadata }: Props) {
+export default function CmaAggregates({ unicorns, cmaMetadata, onSelectHub }: Props) {
   const { formatValue } = useCurrency();
 
   // Calculate aggregate peak for each CMA from unicorns dataset
@@ -35,13 +36,27 @@ export default function CmaAggregates({ unicorns, cmaMetadata }: Props) {
 
       <div style={{ display: "grid", gap: "0.75rem" }}>
         {data.map((c, i) => (
-          <div key={i} className="card stack-mobile" style={{
-            display: "grid", 
-            gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", 
-            gap: "1.5rem", 
-            alignItems: "center",
-            padding: "1.25rem 1.75rem",
-          }}>
+          <div
+            key={i}
+            className="card stack-mobile"
+            onClick={() => onSelectHub?.(c.cma)}
+            role={onSelectHub ? "button" : undefined}
+            tabIndex={onSelectHub ? 0 : undefined}
+            onKeyDown={(e) => {
+              if (onSelectHub && (e.key === "Enter" || e.key === " ")) {
+                e.preventDefault();
+                onSelectHub(c.cma);
+              }
+            }}
+            style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))",
+              gap: "1.5rem",
+              alignItems: "center",
+              padding: "1.25rem 1.75rem",
+              cursor: onSelectHub ? "pointer" : undefined,
+            }}
+          >
             <div>
               <div className="data-label" style={{ marginBottom: 2, fontSize: "0.6rem" }}>CITY</div>
               <div style={{ fontWeight: 700, fontSize: "1rem", color: "var(--navy)" }}>{c.cma}</div>

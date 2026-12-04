@@ -3,7 +3,7 @@
 import { type CuspRow } from "@/types";
 
 const CUSP_LENSES: Record<string, { title: string; lens: string }> = {
-  "Ottawa-Gatineau": { title: "Ottawa-Gatineau", lens: "Deep-Tech Reload" },
+  "Ottawa-Gatineau": { title: "Ottawa-Gatineau", lens: "Deep-Tech Quiet Compounder" },
   "Toronto": { title: "Toronto", lens: "Horizontal Power" },
   "Vancouver": { title: "Vancouver", lens: "Vertical Disruptors" },
   "Montréal": { title: "Montréal", lens: "Care Scale" },

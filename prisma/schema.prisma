@@ -23,6 +23,10 @@ model Unicorn {
   companyStatus         String?  @map("company_status") @db.VarChar(50)
   acquirerRegion        String?  @map("acquirer_region") @db.VarChar(50)
   isRevenueMultiplier   Boolean  @default(false) @map("is_revenue_multiplier")
+  hqAddress             String?  @map("hq_address") @db.Text
+  hqLat                 Float?   @map("hq_lat")
+  hqLng                 Float?   @map("hq_lng")
+  logoUrl               String?  @map("logo_url") @db.VarChar(500)
   lastUpdated           DateTime @default(now()) @map("last_updated")
 
   @@map("unicorns")
@@ -43,6 +47,10 @@ model CompanyOnCusp {
   companyName    String   @map("company_name") @db.VarChar(255)
   hqCma          String?  @map("hq_cma") @db.VarChar(100)
   sectorFocus    String?  @map("sector_focus") @db.VarChar(255)
+  hqAddress      String?  @map("hq_address") @db.Text
+  hqLat          Float?   @map("hq_lat")
+  hqLng          Float?   @map("hq_lng")
+  logoUrl        String?  @map("logo_url") @db.VarChar(500)
   identifiedDate DateTime @default(now()) @map("identified_date") @db.Date
 
   @@map("companies_on_cusp")

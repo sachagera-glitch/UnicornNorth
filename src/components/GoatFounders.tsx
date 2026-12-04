@@ -1,6 +1,15 @@
 "use client";
 
 import React from "react";
+import { type LINEAGE_ROOTS } from "@/data/lineageData";
+
+interface CompoundingLink {
+  rootKey: keyof typeof LINEAGE_ROOTS;
+  href: string;
+  badge: string;
+  ctaLabel: string;
+  economicImpact: string;
+}
 
 interface Founder {
   rank: number;
@@ -10,6 +19,11 @@ interface Founder {
   peak: string;
   description: string;
   wikipediaUrl: string;
+  compounding?: CompoundingLink;
+}
+
+interface GoatFoundersProps {
+  onNavigateCompounding?: (rootKey: keyof typeof LINEAGE_ROOTS) => void;
 }
 
 const FOUNDERS: Founder[] = [
@@ -20,7 +34,14 @@ const FOUNDERS: Founder[] = [
     location: "Ottawa/Toronto (moved 2023)",
     peak: "$300B+ market cap",
     description: "German-born Tobias \"Tobi\" Lütke immigrated to Canada in 2002 and co-founded Shopify in 2006 after building an e-commerce platform for his online snowboard shop, Snowdevil. What began as a side project using Ruby on Rails became the backbone of global e-commerce, powering millions of merchants in over 100 countries. Shopify went public in 2015, and under Lütke’s leadership grew into Canada’s second most valuable company with a market capitalization exceeding $200 billion. A core contributor to the Ruby on Rails framework and creator of open-source libraries like Active Merchant and Liquid, Lütke was named Globe and Mail CEO of the Year in 2014 and received the Meritorious Service Cross in 2018. With a personal net worth exceeding $12 billion, he ranks among Canada’s wealthiest individuals. He has championed AI integration at Shopify, donated over $1 million to environmental causes through Team Trees, and competes as a racing driver in the IMSA SportsCar Championship.",
-    wikipediaUrl: "https://en.wikipedia.org/wiki/Tobias_L%C3%BCtke"
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Tobias_L%C3%BCtke",
+    compounding: {
+      rootKey: "shopify",
+      href: "/shopify-compounding",
+      badge: "Shopify Compounding Effect",
+      ctaLabel: "Explore Shopify Compounding Tree",
+      economicImpact: "Beyond building a $300B+ commerce powerhouse, Shopify has catalyzed a modern compounding ecosystem of 81 documented alumni startups, Shopify Ventures partners, and executive lead investments—recycling engineering talent, venture capital, and merchant infrastructure across Ottawa, Toronto, and global markets."
+    }
   },
   {
     rank: 2,
@@ -29,7 +50,14 @@ const FOUNDERS: Founder[] = [
     location: "Waterloo, ON",
     peak: "$130B adjusted peak",
     description: "Born in Istanbul to Greek parents and raised in Windsor, Ontario, Mike Lazaridis co-founded Research In Motion (RIM) in 1984 while still a student at the University of Waterloo. RIM’s first breakthrough was an award-winning barcode reader for the film industry, earning both an Academy Award (1999) and an Emmy (1994) for technical achievement. The profits funded wireless research that produced the BlackBerry in 1999, a device that fundamentally changed how the world communicates. At its peak, BlackBerry had over 80 million subscribers and RIM’s market cap exceeded $80 billion. Lazaridis was named one of TIME’s 100 Most Influential People in 2000, an Officer of the Order of Canada in 2006, and a Fellow of the Royal Society in 2014. Beyond BlackBerry, his philanthropy is staggering: he donated over $170 million to found the Perimeter Institute for Theoretical Physics and over $100 million to the Institute for Quantum Computing at the University of Waterloo. He co-founded Quantum Valley Investments in 2013 to commercialize quantum breakthroughs. Lazaridis holds over 30 patents in wireless technology.",
-    wikipediaUrl: "https://en.wikipedia.org/wiki/Mike_Lazaridis"
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Mike_Lazaridis",
+    compounding: {
+      rootKey: "blackberry",
+      href: "/blackberry-compounding",
+      badge: "BlackBerry Compounding Effect",
+      ctaLabel: "Explore BlackBerry Compounding Tree",
+      economicImpact: "Alongside co-founder Doug Fregin and co-CEO Jim Balsillie, BlackBerry transformed Waterloo into a world-class deep-tech corridor—seeding 29 documented alumni startups, venture funds, and research institutes including unicorn exit Magnet Forensics ($1.8B), Auvik Networks ($310M), Kindred AI, Vidyard, Quantum Valley Investments ($100M), Perimeter Institute ($180M+ founder funding), and CIGI ($30M endowment)."
+    }
   },
   {
     rank: 3,
@@ -47,7 +75,14 @@ const FOUNDERS: Founder[] = [
     location: "Ottawa, ON (Kanata)",
     peak: "$28.5B combined peak",
     description: "Sir Terry Matthews, born in Newport, Wales, is the godfather of Ottawa’s tech sector and has founded or funded over 200 companies in high-tech communications. After emigrating to Canada and joining Microsystems International, he co-founded Mitel in 1972 with Michael Cowpland. Mitel became a global leader in PBX systems and telecom semiconductors before British Telecom acquired a controlling stake in 1985. Undeterred, Matthews founded Newbridge Networks in 1986, building it into a worldwide data networking powerhouse with $1.8 billion in revenue and 6,500 employees. Alcatel acquired Newbridge for $7.1 billion in 2000, making Matthews the largest single shareholder in the French telecom giant and a billionaire. He later reacquired Mitel and invested over $600 million to reinvent it. Matthews was also a principal investor in DragonWave, an Ottawa-based microwave packet backhaul company that reached a peak valuation of $1.2 billion before being acquired. Wales’ first billionaire, Matthews was knighted in 2001, holds an OBE, and is an Officer of the Order of Canada. He also owns the Celtic Manor Resort, which hosted the 2010 Ryder Cup and the 2014 NATO summit. Through Wesley Clover, he continues to invest in and incubate emerging tech firms.",
-    wikipediaUrl: "https://en.wikipedia.org/wiki/Terry_Matthews"
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Terry_Matthews",
+    compounding: {
+      rootKey: "nortel",
+      href: "/nortel-compounding",
+      badge: "Nortel & BNR Compounding Effect",
+      ctaLabel: "Explore Nortel & BNR Compounding Tree",
+      economicImpact: "After working at Microsystems International (Northern Electric’s semiconductor subsidiary) before leaving to co-found Mitel—and later launching Newbridge Networks and backing DragonWave—Matthews anchored one of the most prolific branches of Ottawa’s Nortel & BNR Silicon Valley North lineage, helping launch or seed Wesley Clover, Celtic House Venture Partners, March Networks, CounterPath, and dozens of telecom and networking ventures."
+    }
   },
   {
     rank: 5,
@@ -65,7 +100,14 @@ const FOUNDERS: Founder[] = [
     location: "Ottawa, ON",
     peak: "$12.1B combined peak",
     description: "Michael Cowpland is one of Canada’s most prolific tech entrepreneurs, having co-founded two major technology companies in Ottawa’s Silicon Valley North. Born in Sussex, England, Cowpland co-founded Mitel with Terry Matthews in 1972, growing it into a global telecom equipment manufacturer before British Telecom’s acquisition. He then founded Corel Corporation in 1985, which became best known for CorelDRAW, a graphics software suite that at its peak rivaled Adobe. Corel also acquired WordPerfect from Novell and developed a Linux distribution, positioning itself as a challenger to Microsoft’s office software dominance. At its dot-com peak, Corel’s market capitalization exceeded $6 billion. Cowpland’s contributions helped establish Ottawa as one of Canada’s premier technology corridors, seeding an ecosystem of talent and innovation that spawned dozens of subsequent companies.",
-    wikipediaUrl: "https://en.wikipedia.org/wiki/Michael_Cowpland"
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Michael_Cowpland",
+    compounding: {
+      rootKey: "nortel",
+      href: "/nortel-compounding",
+      badge: "Nortel & BNR Compounding Effect",
+      ctaLabel: "Explore Nortel & BNR Compounding Tree",
+      economicImpact: "Having worked at Bell-Northern Research (BNR) and Northern Electric’s semiconductor subsidiary Microsystems International before leaving to co-found Mitel and later founding Corel, Cowpland forged a multi-generational branch of the Nortel & BNR compounding tree that trained thousands of engineers and anchored Ottawa’s software and telecom talent pipeline."
+    }
   },
   {
     rank: 7,
@@ -110,7 +152,14 @@ const FOUNDERS: Founder[] = [
     location: "Ottawa, ON",
     peak: "$295.0B adjusted peak",
     description: "Jozef Straus co-founded JDS Fitel, a fiber optics company that merged with Uniphase in 1999 to form JDS Uniphase (JDSU). At the height of the dot-com boom, JDSU briefly became one of the most valuable companies in the world, with a market capitalization reaching $295.0 billion (adjusted to 2025 CAD), making it by far the largest Canadian tech company by market cap at the time. The company was the dominant supplier of fiber-optic components that powered the global telecommunications buildout of the late 1990s. Though the stock crashed with the telecom bubble in 2001, Straus’s work helped establish Canada as a global leader in photonics and fiber-optic technology, creating an entire industry cluster in Ottawa.",
-    wikipediaUrl: "https://en.wikipedia.org/wiki/JDSU"
+    wikipediaUrl: "https://en.wikipedia.org/wiki/JDSU",
+    compounding: {
+      rootKey: "nortel",
+      href: "/nortel-compounding",
+      badge: "Nortel & BNR Compounding Effect",
+      ctaLabel: "Explore Nortel & BNR Compounding Tree",
+      economicImpact: "After working as an optical researcher at Bell-Northern Research (BNR) before leaving with fellow BNR alumni in 1981 to co-found JDS Fitel—and later scaling JDS Uniphase to a $295B adjusted peak—Straus catalyzed Canada’s global photonics and optical networking cluster as a cornerstone branch of the Nortel & BNR compounding tree."
+    }
   },
   {
     rank: 12,
@@ -200,11 +249,18 @@ const FOUNDERS: Founder[] = [
     location: "Ottawa, ON (Kanata)",
     peak: "$5B adjusted peak",
     description: "Lumonics, founded in 1970 by Alan Buchanan, Gordon Mauchel, and Allan Crawford, was a pioneer in global laser manufacturing and the first venture-capital-financed high-tech company in Ottawa’s Kanata region, now known as 'Silicon Valley North.' Specializing in pulsed gas laser technology, Lumonics became the third-largest laser company in the world by the mid-1980s. Its breakthrough LaserMark system set the global standard for high-speed industrial marking. The company’s success laid the foundation for Ottawa’s emergence as a global technology hub, spawning a lineage of talent and innovation that continues to influence the Canadian tech ecosystem today. Lumonics merged with General Scanning Inc. in 1999 and was later acquired by GSI Group, leaving a lasting legacy as one of Canada’s most significant industrial technology success stories.",
-    wikipediaUrl: "https://en.wikipedia.org/wiki/Lumonics"
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Lumonics",
+    compounding: {
+      rootKey: "nrc_gov",
+      href: "/nrc-compounding",
+      badge: "NRC & Government Compounding Effect",
+      ctaLabel: "Explore NRC & Government Compounding Tree",
+      economicImpact: "Licensing federal Defence Research Establishment laser technology and collaborating closely with the National Research Council (NRC) to build Kanata’s first venture-backed high-tech company, Lumonics anchored a foundational photonics branch in the NRC & Government compounding tree—whose alumni went on to build subsequent optics, 3D sensing, and semiconductor ventures across Ottawa."
+    }
   }
 ];
 
-export default function GoatFounders() {
+export default function GoatFounders({ onNavigateCompounding }: GoatFoundersProps) {
   return (
     <div className="animate-in">
       <section className="section">
@@ -322,6 +378,65 @@ export default function GoatFounders() {
                 }}>
                   {f.description}
                 </div>
+
+                {f.compounding && (
+                  <div style={{
+                    marginTop: "1.5rem",
+                    padding: "1.15rem 1.35rem",
+                    background: "var(--paper-warm)",
+                    border: "1px solid var(--border)",
+                    borderLeft: "3px solid var(--red)",
+                    borderRadius: "6px",
+                    maxWidth: "900px",
+                  }}>
+                    <div style={{
+                      fontFamily: "'Roboto Mono', monospace",
+                      fontSize: "0.7rem",
+                      fontWeight: 700,
+                      textTransform: "uppercase",
+                      letterSpacing: "0.08em",
+                      color: "var(--red)",
+                      marginBottom: "0.45rem",
+                    }}>
+                      Compounding Effect &amp; Economic Impact · {f.compounding.badge}
+                    </div>
+                    <p style={{
+                      margin: "0 0 0.85rem 0",
+                      fontSize: "0.92rem",
+                      lineHeight: 1.6,
+                      color: "var(--navy)",
+                    }}>
+                      {f.compounding.economicImpact}
+                    </p>
+                    <a
+                      href={f.compounding.href}
+                      onClick={(e) => {
+                        if (onNavigateCompounding && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button === 0) {
+                          e.preventDefault();
+                          onNavigateCompounding(f.compounding!.rootKey);
+                        }
+                      }}
+                      style={{
+                        display: "inline-flex",
+                        alignItems: "center",
+                        gap: "0.4rem",
+                        padding: "0.45rem 0.9rem",
+                        borderRadius: "4px",
+                        background: "var(--navy)",
+                        color: "white",
+                        textDecoration: "none",
+                        fontFamily: "'Roboto Mono', monospace",
+                        fontSize: "0.72rem",
+                        fontWeight: 600,
+                        letterSpacing: "0.04em",
+                        textTransform: "uppercase",
+                      }}
+                    >
+                      <span>{f.compounding.ctaLabel}</span>
+                      <span aria-hidden="true">→</span>
+                    </a>
+                  </div>
+                )}
               </div>
             </div>
           ))}

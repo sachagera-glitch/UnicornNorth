@@ -41,6 +41,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: 'https://www.unicornnorth.com/blackberry-compounding',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: 'https://www.unicornnorth.com/nortel-compounding',
       lastModified: new Date(),
       changeFrequency: 'monthly',

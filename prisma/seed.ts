@@ -1,5 +1,35 @@
 import "dotenv/config";
+import fs from "fs";
+import path from "path";
 import pg from "pg";
+
+interface HqLocationEntry {
+  address: string;
+  lat: number | null;
+  lng: number | null;
+}
+
+interface HqLocationsFile {
+  unicorns: Record<string, HqLocationEntry>;
+  cusp: Record<string, HqLocationEntry>;
+}
+
+const hqLocationsPath = path.resolve(__dirname, "data/hqLocations.json");
+const hqLocations: HqLocationsFile = fs.existsSync(hqLocationsPath)
+  ? JSON.parse(fs.readFileSync(hqLocationsPath, "utf-8"))
+  : { unicorns: {}, cusp: {} };
+
+interface LogoLocationEntry {
+  logoUrl: string | null;
+}
+interface CompanyLogosFile {
+  unicorns: Record<string, LogoLocationEntry>;
+  cusp: Record<string, LogoLocationEntry>;
+}
+const companyLogosPath = path.resolve(__dirname, "data/companyLogos.json");
+const companyLogos: CompanyLogosFile = fs.existsSync(companyLogosPath)
+  ? JSON.parse(fs.readFileSync(companyLogosPath, "utf-8"))
+  : { unicorns: {}, cusp: {} };
 
 const pool = new pg.Pool({
   connectionString: process.env.DATABASE_URL,
@@ -19,7 +49,7 @@ async function main() {
     await client.query("DELETE FROM cma_decade_stats");
     await client.query("DELETE FROM unicorns");
 
-    // ── Unicorns (119 companies) ──────────────
+    // ── Unicorns (121 companies) ──────────────
     const unicorns = [
       ["Nortel / BNR", 1895, 114, "Capped at 2009: Filed Ch. 11 / CCAA bankruptcy in 2009", "Ottawa-Gatineau", "Telecom", 'N/A', "1990s", 768.6, "Defunct", false, null],
       ["JDS Uniphase (JDSU)", 1981, 34, "Capped at 2015: Split into Lumentum & Viavi 2015; JDSU name retired", "Ottawa-Gatineau", "Telecom", 'Jozef Straus; Kevin Kalkhoven', "1990s", 295.0, "Acquired", false, 'US'],
@@ -61,7 +91,7 @@ async function main() {
       ["Verafin", 2003, 18, "Capped at 2021: Acquired by Nasdaq Feb 2021; rebranded Nasdaq Verafin", "St. John's", "Cyber/Fintech", 'Jamie King, Raymond Pretty', "2020s", 4.1, "Acquired", false, 'US'],
       ["ApplyBoard", 2015, 11, "Active: age uses current year (2026)", "Waterloo-Kitchener-C", "Edtech", 'Martin, Meti & Massi Basiri', "2020s", 4.0, "Private", false, null],
       ["MDA Space", 1969, 57, "Active: age uses current year (2026)", "Toronto", "Hardware", 'John S. MacDonald', "2020s", 4.0, "Public", false, null],
-      ["Tenstorrent", 2016, 10, "Active: age uses current year (2026)", "Toronto", "AI", 'Ljubisa Bajic', "2020s", 6.0, "Private", false, null],
+      ["Tenstorrent", 2016, 10, "Active: age uses current year (2026)", "Toronto", "AI", 'Ljubisa Bajic', "2020s", 8.8, "Private", false, null],
       ["Mitel", 1973, 53, "Active: age uses current year (2026)", "Ottawa-Gatineau", "Telecom", 'Terry Matthews, Michael Cowpland', "1980s", 5.5, "Private (post-Ch. 11)", false, null],
       ["Entrust", 1996, 30, "Active: age uses current year (2026)", "Ottawa-Gatineau", "Cybersecurity", 'Nortel spin-off', "2000s", 3.7, "Acquired", false, 'US'],
       ["Fullscript", 2011, 15, "Active: age uses current year (2026)", "Ottawa-Gatineau", "Digital Health", 'Kyle Braatz, Brad Dyment, Chris Wise', "2020s", 6.0, "Private", false, null],
@@ -126,7 +156,7 @@ async function main() {
       ["Nord Quantique", 2020, 6, "Active: age uses current year (2026)", "Sherbrooke", "Quantum", 'Julien Camirand Lemyre; Philippe St-Jean', "2020s", 1.96, "Private", false, null],
       ["Photonic", 2016, 10, "Active: age uses current year (2026)", "Vancouver", "Quantum", 'Stephanie Simmons; Michael Thewalt', "2020s", 2.70, "Private", false, null],
       ["Turbopuffer", 2023, 3, "Active: age uses current year (2026)", "Ottawa-Gatineau", "AI", "Simon Hørup Eskildsen; Justine Li", "2020s", 2.0, "Private", false, null],
-      ["Beacon Software", 2024, 2, "Active: age uses current year (2026)", "Toronto", "AI Rollup", 'Nilam Ganeshthiran, Divya Gupta', "2020s", 1.95, "Private", false, null],
+      ["Beacon Software", 2024, 2, "Active: age uses current year (2026)", "Toronto", "AI Rollup", 'Nilam Ganenthiran, Divya Gupta', "2020s", 2.40, "Private", false, null],
       ["Nesto", 2018, 8, "Active: age uses current year (2026)", "Montréal", "Fintech", 'Malik Yacout et al.', "2020s", 1.47, "Private", false, null],
       ["Calian Group", 1982, 44, "Active: age uses current year (2026)", "Ottawa-Gatineau", "Defence/Space", 'Larry O\'Brien', "2020s", 1.06, "Public", false, null],
       ["Ranovus", 2012, 14, "Active: age uses current year (2026)", "Ottawa-Gatineau", "Semiconductors", "Hamid Arabzadeh, Saeid Aramideh", "2020s", 2.12, "Private", false, null],
@@ -140,6 +170,8 @@ async function main() {
       ["Propel Holdings", 2011, 15, "Active: age uses current year (2026)", "Toronto", "Fintech", "Clive Kinross", "2020s", 1.50, "Public", false, null],
       ["Hostaway", 2015, 11, "Active: age uses current year (2026)", "Toronto", "Travel Tech", "Marcus Räder", "2020s", 1.30, "Private", false, null],
       ["Blue J", 2015, 11, "Active: age uses current year (2026)", "Toronto", "AI", "Benjamin Alarie, Anthony Niblett, Albert Yoon, Brett Janssen", "2020s", 1.0, "Private", false, null],
+      ["Taalas", 2023, 3, "Capped at 2026: Acquired by AMD for US$2.9B; announced Aug 2026, closed Nov 2026", "Toronto", "AI Hardware", "Ljubisa Bajic, Drago Ignjatovic, Lejla Bajic", "2020s", 4.10, "Acquired", false, "US"],
+      ["Kepler Communications", 2015, 11, "Active: age uses current year (2026)", "Toronto", "Space Tech", "Mina Mitry, Wen Cheng Chong, Mark Michael, Jeffrey Osborne", "2020s", 1.40, "Private", false, null],
     ];
 
     for (const u of unicorns) {
@@ -156,10 +188,12 @@ async function main() {
       const multi = u[10] as boolean;
       const region = u[11] as string | null;
       
+      const hqLoc = hqLocations.unicorns[name];
+      const logoEntry = companyLogos.unicorns[name];
       await client.query(
-        `INSERT INTO unicorns (company_name, founded_year, company_age_years, age_basis, hq_cma, industry, founders, first_unicorn_decade, peak_valuation_cad_2025, company_status, is_revenue_multiplier, acquirer_region)
-         VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12)`,
-        [name, foundedYear, age, ageBasis, hq, industry, founders, decade, peak, status, multi, region]
+        `INSERT INTO unicorns (company_name, founded_year, company_age_years, age_basis, hq_cma, industry, founders, first_unicorn_decade, peak_valuation_cad_2025, company_status, is_revenue_multiplier, acquirer_region, hq_address, hq_lat, hq_lng, logo_url)
+         VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15, $16)`,
+        [name, foundedYear, age, ageBasis, hq, industry, founders, decade, peak, status, multi, region, hqLoc?.address ?? null, hqLoc?.lat ?? null, hqLoc?.lng ?? null, logoEntry?.logoUrl ?? null]
       );
     }
     console.log(`✅ Seeded ${unicorns.length} unicorns`);
@@ -177,7 +211,7 @@ async function main() {
       ["Toronto", "1990s", 2, 0.50],
       ["Toronto", "2000s", 2, 0.40],
       ["Toronto", "2010s", 3, 0.55],
-      ["Toronto", "2020s", 38, 6.13],
+      ["Toronto", "2020s", 40, 6.45],
 
       // Vancouver
       ["Vancouver", "1990s", 1, 0.63],
@@ -248,17 +282,19 @@ async function main() {
     ];
 
     for (const c of onCusp) {
+      const hqLoc = hqLocations.cusp[c[0]];
+      const logoEntry = companyLogos.cusp[c[0]];
       await client.query(
-        `INSERT INTO companies_on_cusp (company_name, hq_cma, sector_focus)
-         VALUES ($1, $2, $3)`,
-        c
+        `INSERT INTO companies_on_cusp (company_name, hq_cma, sector_focus, hq_address, hq_lat, hq_lng, logo_url)
+         VALUES ($1, $2, $3, $4, $5, $6, $7)`,
+        [...c, hqLoc?.address ?? null, hqLoc?.lat ?? null, hqLoc?.lng ?? null, logoEntry?.logoUrl ?? null]
       );
     }
     console.log(`✅ Seeded ${onCusp.length} companies on the cusp`);
 
     // ── CMA Metadata (Editorial descriptions for Tech Hubs) ──────────────
     const cmaMetadata = [
-      ["Ottawa-Gatineau", "The Historical Titan", "Generated nearly 70% of all-time value."],
+      ["Ottawa-Gatineau", "Deep-Tech Quiet Compounder", "Historical titan generating nearly 70% of all-time value — quietly compounding from Kanata's silicon roots into semiconductors, defence, cybersecurity, and SaaS."],
       ["Toronto", "Modern Growth Engine", "Dominates 2020s volume."],
       ["Waterloo-Kitchener-C", "Durable Platform Hub", "Built around lasting anchors."],
       ["Montréal", "High-Value Scale", "Fewer companies, but large average scale."],

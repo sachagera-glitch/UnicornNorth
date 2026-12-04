@@ -12,6 +12,7 @@ import IntensityHeatmap from "@/components/charts/IntensityHeatmap";
 import UnicornIntensity from "@/components/charts/UnicornIntensity";
 import NarwhalFlow from "@/components/charts/NarwhalFlow";
 import SuccessorRadar from "@/components/charts/SuccessorRadar";
+import TechHubsMap from "@/components/TechHubsMap";
 import CmaAggregates from "@/components/CmaAggregates";
 import OnTheCusp from "@/components/OnTheCusp";
 import TechEras from "@/components/TechEras";
@@ -19,7 +20,7 @@ import VitalityTab from "@/components/VitalityTab";
 import CmaRegionalSplit from "@/components/charts/CmaRegionalSplit";
 import IndustryLandscape from "@/components/charts/IndustryLandscape";
 import GoatFounders from "@/components/GoatFounders";
-import LineageTab from "@/components/LineageTab";
+import LineageTab, { LINEAGE_ROOT_ROUTES } from "@/components/LineageTab";
 import ValueConcentration from "@/components/charts/ValueConcentration";
 import AboutUs from "@/components/AboutUs";
 import SubscribeBanner from "@/components/SubscribeBanner";
@@ -48,6 +49,7 @@ const PATH_TO_TAB: Record<string, { tab: TabKey; rootKey?: keyof typeof LINEAGE_
   "/tech-hubs": { tab: "regions" },
   "/compounding-effect": { tab: "lineage", rootKey: "shopify" },
   "/shopify-compounding": { tab: "lineage", rootKey: "shopify" },
+  "/blackberry-compounding": { tab: "lineage", rootKey: "blackberry" },
   "/nortel-compounding": { tab: "lineage", rootKey: "nortel" },
   "/cognos-compounding": { tab: "lineage", rootKey: "cognos" },
   "/nrc-compounding": { tab: "lineage", rootKey: "nrc_gov" },
@@ -60,6 +62,17 @@ const PATH_TO_TAB: Record<string, { tab: TabKey; rootKey?: keyof typeof LINEAGE_
 export default function ClientPage({ unicorns, cmaStats, onCusp, cmaMetadata, initialTab = "overview", initialRootKey }: Props) {
   const [activeTab, setActiveTab] = useState<TabKey>(initialTab);
   const [activeRootKey, setActiveRootKey] = useState<keyof typeof LINEAGE_ROOTS | undefined>(initialRootKey);
+  const [selectedTechHub, setSelectedTechHub] = useState<string | null>(null);
+
+  const handleSelectTechHubFromCard = useCallback((cma: string) => {
+    setSelectedTechHub(cma);
+    if (typeof window !== "undefined") {
+      const el = document.getElementById("tech-hubs-atlas");
+      if (el) {
+        el.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+  }, []);
 
   const handleTabChange = useCallback((tab: TabKey) => {
     setActiveTab(tab);
@@ -69,6 +82,19 @@ export default function ClientPage({ unicorns, cmaStats, onCusp, cmaMetadata, in
         window.history.pushState(null, "", route.href);
         document.title = route.title;
       }
+    }
+  }, []);
+
+  const handleNavigateCompounding = useCallback((rootKey: keyof typeof LINEAGE_ROOTS) => {
+    setActiveRootKey(rootKey);
+    setActiveTab("lineage");
+    if (typeof window !== "undefined") {
+      const route = LINEAGE_ROOT_ROUTES[rootKey];
+      if (route) {
+        window.history.pushState(null, "", route.href);
+        document.title = route.title;
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
     }
   }, []);
 
@@ -142,7 +168,7 @@ export default function ClientPage({ unicorns, cmaStats, onCusp, cmaMetadata, in
     }
   }
 
-  // 5. Historical Powerhouse (Ottawa is the historical king by legacy/density)
+  // 5. Deep-Tech Quiet Compounder (Ottawa-Gatineau: historical titan & deep-tech compounder)
   const historicalPowerhouse = "Ottawa-Gatineau";
   const historicalPowerhouseCount = hubCounts[historicalPowerhouse] || 0;
 
@@ -203,7 +229,18 @@ export default function ClientPage({ unicorns, cmaStats, onCusp, cmaMetadata, in
         {/* ── Tech Hubs Tab ─────────────────────────────────────────── */}
         {activeTab === "regions" && (
           <div className="animate-in">
-            <CmaAggregates unicorns={unicorns} cmaMetadata={cmaMetadata} />
+            <TechHubsMap
+              unicorns={unicorns}
+              onCusp={onCusp}
+              cmaMetadata={cmaMetadata}
+              selectedHub={selectedTechHub}
+              onSelectHub={setSelectedTechHub}
+            />
+            <CmaAggregates
+              unicorns={unicorns}
+              cmaMetadata={cmaMetadata}
+              onSelectHub={handleSelectTechHubFromCard}
+            />
             <UnicornIntensity unicorns={unicorns} />
             <NarwhalFlow />
           </div>
@@ -214,7 +251,7 @@ export default function ClientPage({ unicorns, cmaStats, onCusp, cmaMetadata, in
         )}
 
         {activeTab === "founders" && (
-          <GoatFounders />
+          <GoatFounders onNavigateCompounding={handleNavigateCompounding} />
         )}
 
         {/* ── Radar Tab ──────────────────────────────────────────── */}

@@ -12,6 +12,10 @@ export interface UnicornRow {
   companyStatus: string | null;
   acquirerRegion: string | null;
   isRevenueMultiplier: boolean;
+  hqAddress: string | null;
+  hqLat: number | null;
+  hqLng: number | null;
+  logoUrl: string | null;
   lastUpdated: Date;
 }
 
@@ -27,6 +31,10 @@ export interface CuspRow {
   companyName: string;
   hqCma: string | null;
   sectorFocus: string | null;
+  hqAddress: string | null;
+  hqLat: number | null;
+  hqLng: number | null;
+  logoUrl: string | null;
   identifiedDate: Date;
 }
 

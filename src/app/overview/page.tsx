@@ -6,11 +6,11 @@ import { Unicorn, CmaDecadeStat } from "@prisma/client";
 export const metadata: Metadata = {
   title: "Canadian Tech Ecosystem Overview | UnicornNorth",
   description:
-    "Explore the macro overview of the Canadian technology ecosystem: 119 unicorn companies, $2.23 Trillion in aggregate peak value, four eras of Canadian tech, value epochs, and regional industry landscapes.",
+    "Explore the macro overview of the Canadian technology ecosystem: 121 unicorn companies, $2.24 Trillion in aggregate peak value, four eras of Canadian tech, value epochs, and regional industry landscapes.",
   openGraph: {
     title: "Canadian Tech Ecosystem Overview | UnicornNorth",
     description:
-      "Explore the macro overview of the Canadian technology ecosystem: 119 unicorn companies, $2.23 Trillion in aggregate peak value, four eras of Canadian tech, value epochs, and regional industry landscapes.",
+      "Explore the macro overview of the Canadian technology ecosystem: 121 unicorn companies, $2.24 Trillion in aggregate peak value, four eras of Canadian tech, value epochs, and regional industry landscapes.",
     url: "https://www.unicornnorth.com/overview",
     siteName: "UnicornNorth",
     images: [

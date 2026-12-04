@@ -18,7 +18,7 @@ const ERAS = [
   {
     years: "2020s",
     title: "The bloom",
-    desc: "85+ new unicorns across AI, fintech, web3, cleantech, and transportation tech. Toronto leads volume, Vancouver diversity, Calgary emerges.",
+    desc: "90+ new unicorns across AI, fintech, web3, cleantech, space tech, and transportation tech. Toronto leads volume, Vancouver diversity, Ottawa quietly compounds deep tech, and Calgary emerges.",
     trait: "Multi-hub, multi-sector, but valuations largely unproven",
     color: "#059669", // Emerald-600
   },

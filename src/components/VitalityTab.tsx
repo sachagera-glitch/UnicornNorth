@@ -280,8 +280,8 @@ export default function VitalityTab({ unicorns, cmaStats }: Props) {
             {
               val: `${ottawaGonePct}%`,
               valColor: "var(--navy)",
-              title: "Ottawa's historical companies are gone",
-              desc: `Of Ottawa's ${ottawaUnicorns.length} unicorns, ${ottawaGone} are now acquired, defunct, or PE-owned. Only ${ottawaUnicorns.length - ottawaGone} remain independent — a stark contrast to Toronto.`
+              title: "Ottawa's turnover — and quiet compounding",
+              desc: `Of Ottawa-Gatineau's ${ottawaUnicorns.length} unicorns, ${ottawaGone} historical titans were acquired, defunct, or PE-owned — yet ${ottawaUnicorns.length - ottawaGone} remain independent as the hub quietly compounds new deep-tech, AI, semiconductor, and SaaS leaders.`
             },
             {
               val: formatValue(constellationPeak * 1_000_000_000),

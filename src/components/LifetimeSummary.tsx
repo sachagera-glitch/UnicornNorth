@@ -26,7 +26,7 @@ export default function LifetimeSummary(props: LifetimeSummaryProps) {
     },
     { label: "Dominant Hub", value: <div>{props.dominantHub}<br/><span style={{ fontSize: "0.7rem", color: "var(--slate-light)" }}>({props.dominantHubCount} Unicorn Companies)</span></div> },
     { label: "Highest Per-Capita", value: <div>{props.highestPerCapita}<br/><span style={{ fontSize: "0.7rem", color: "var(--slate-light)" }}>({props.highestPerCapitaRate} Unicorns produced per 1M People)</span></div> },
-    { label: "Historical Powerhouse", value: <div>{props.historicalPowerhouse}<br/><span style={{ fontSize: "0.7rem", color: "var(--slate-light)" }}>({props.historicalPowerhouseCount} Unicorn Companies)</span></div> },
+    { label: "Deep-Tech Quiet Compounder", value: <div>{props.historicalPowerhouse}<br/><span style={{ fontSize: "0.7rem", color: "var(--slate-light)" }}>({props.historicalPowerhouseCount} Unicorns · Historical Titan)</span></div> },
     { label: "Highest Individual Peak*", value: <div>{props.highestIndividualName}<br/><span style={{ fontSize: "0.7rem", color: "var(--slate-light)" }}>({formatValue(props.highestIndividualPeak)})</span></div> },
   ];
 

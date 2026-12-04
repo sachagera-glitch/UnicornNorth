@@ -21,6 +21,10 @@ export const LINEAGE_ROOT_ROUTES: Record<keyof typeof LINEAGE_ROOTS, { href: str
     href: "/shopify-compounding",
     title: "Shopify Compounding Effect | UnicornNorth",
   },
+  blackberry: {
+    href: "/blackberry-compounding",
+    title: "BlackBerry Compounding Effect | UnicornNorth",
+  },
 };
 
 interface Props {
@@ -31,6 +35,7 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
   const [activeRootKey, setActiveRootKey] = useState<keyof typeof LINEAGE_ROOTS>(initialRootKey);
   const [selectedNode, setSelectedNode] = useState<LineageNode | null>(null);
   const [shopifyCategoryFilter, setShopifyCategoryFilter] = useState<'all' | 'alumni' | 'strategic_partner' | 'lead_investment' | 'canadian_unicorns' | 'us_global_unicorns' | 'acquired'>('all');
+  const [blackberryCategoryFilter, setBlackberryCategoryFilter] = useState<'all' | 'alumni' | 'vc_fund' | 'institute' | 'unicorns' | 'acquired' | 'closed'>('all');
 
   useEffect(() => {
     setActiveRootKey(initialRootKey);
@@ -38,30 +43,49 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
 
   const activeRoot = LINEAGE_ROOTS[activeRootKey];
 
-  // Shopify specific filtered dataset
+  // Filtered dataset for Shopify & BlackBerry
   const currentTreeData = useMemo(() => {
     const rawData = activeRoot.data || [];
-    if (activeRootKey !== "shopify") return rawData;
 
-    return rawData.filter(node => {
-      if (node.id === 'shopify') return true; // Always display root entity
+    if (activeRootKey === "shopify") {
+      return rawData.filter(node => {
+        if (node.id === 'shopify') return true; // Always display root entity
 
-      // Alumni tenure default cutoff (2+ years)
-      if (node.category === 'alumni' && node.alumniTenureYears !== undefined) {
-        if (node.alumniTenureYears < 2) return false;
-      }
+        // Alumni tenure default cutoff (2+ years)
+        if (node.category === 'alumni' && node.alumniTenureYears !== undefined) {
+          if (node.alumniTenureYears < 2) return false;
+        }
 
-      if (shopifyCategoryFilter === 'all') return true;
-      if (shopifyCategoryFilter === 'alumni') return node.category === 'alumni';
-      if (shopifyCategoryFilter === 'strategic_partner') return node.category === 'strategic_partner';
-      if (shopifyCategoryFilter === 'lead_investment') return node.category === 'lead_investment';
-      if (shopifyCategoryFilter === 'canadian_unicorns') return node.isUnicorn && node.unicornRegion === 'Canadian';
-      if (shopifyCategoryFilter === 'us_global_unicorns') return node.isUnicorn && node.unicornRegion === 'US / Global';
-      if (shopifyCategoryFilter === 'acquired') return node.status === 'acquired';
+        if (shopifyCategoryFilter === 'all') return true;
+        if (shopifyCategoryFilter === 'alumni') return node.category === 'alumni';
+        if (shopifyCategoryFilter === 'strategic_partner') return node.category === 'strategic_partner';
+        if (shopifyCategoryFilter === 'lead_investment') return node.category === 'lead_investment';
+        if (shopifyCategoryFilter === 'canadian_unicorns') return node.isUnicorn && node.unicornRegion === 'Canadian';
+        if (shopifyCategoryFilter === 'us_global_unicorns') return node.isUnicorn && node.unicornRegion === 'US / Global';
+        if (shopifyCategoryFilter === 'acquired') return node.status === 'acquired';
 
-      return true;
-    });
-  }, [activeRoot, activeRootKey, shopifyCategoryFilter]);
+        return true;
+      });
+    }
+
+    if (activeRootKey === "blackberry") {
+      return rawData.filter(node => {
+        if (node.id === 'blackberry') return true; // Always display root entity
+
+        if (blackberryCategoryFilter === 'all') return true;
+        if (blackberryCategoryFilter === 'alumni') return node.category === 'alumni';
+        if (blackberryCategoryFilter === 'vc_fund') return node.category === 'vc_fund';
+        if (blackberryCategoryFilter === 'institute') return node.category === 'institute';
+        if (blackberryCategoryFilter === 'unicorns') return Boolean(node.isUnicorn);
+        if (blackberryCategoryFilter === 'acquired') return node.status === 'acquired';
+        if (blackberryCategoryFilter === 'closed') return node.status === 'closed';
+
+        return true;
+      });
+    }
+
+    return rawData;
+  }, [activeRoot, activeRootKey, shopifyCategoryFilter, blackberryCategoryFilter]);
 
   const shopifyStats = useMemo(() => {
     const d = LINEAGE_ROOTS.shopify.data || [];
@@ -85,11 +109,40 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
     };
   }, []);
 
+  const blackberryStats = useMemo(() => {
+    const d = LINEAGE_ROOTS.blackberry.data || [];
+    const entities = d.filter(n => n.id !== 'blackberry');
+    const alumniCount = entities.filter(n => n.category === 'alumni').length;
+    const vcFundCount = entities.filter(n => n.category === 'vc_fund').length;
+    const instituteCount = entities.filter(n => n.category === 'institute').length;
+    const unicornCount = d.filter(n => n.isUnicorn).length;
+    const acquiredCount = entities.filter(n => n.status === 'acquired').length;
+    const closedCount = entities.filter(n => n.status === 'closed').length;
+    return {
+      total: d.length,
+      spinoffs: entities.length,
+      alumni: alumniCount,
+      vcFunds: vcFundCount,
+      institutes: instituteCount,
+      fundsAndInstitutes: vcFundCount + instituteCount,
+      unicorns: unicornCount,
+      acquired: acquiredCount,
+      closed: closedCount,
+    };
+  }, []);
+
   const stats = useMemo(() => {
     if (activeRootKey === "shopify") {
       return {
         total: currentTreeData.length,
         companies: currentTreeData.filter(n => n.type === 'company' && n.id !== 'shopify').length,
+        unicorns: currentTreeData.filter(n => n.isUnicorn).length
+      };
+    }
+    if (activeRootKey === "blackberry") {
+      return {
+        total: currentTreeData.length,
+        companies: currentTreeData.filter(n => n.type === 'company' && n.id !== 'blackberry').length,
         unicorns: currentTreeData.filter(n => n.isUnicorn).length
       };
     }
@@ -116,7 +169,7 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
             </p>
           </div>
           
-          <div style={{ display: "flex", gap: "0.5rem", background: "var(--border-light)", padding: "0.25rem", borderRadius: "6px" }}>
+          <div style={{ display: "flex", gap: "0.5rem", background: "var(--border-light)", padding: "0.25rem", borderRadius: "6px", flexWrap: "wrap" }}>
             {(Object.keys(LINEAGE_ROOTS) as Array<keyof typeof LINEAGE_ROOTS>).map((key) => {
               const route = LINEAGE_ROOT_ROUTES[key];
               return (
@@ -129,6 +182,7 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
                       setActiveRootKey(key);
                       setSelectedNode(null);
                       setShopifyCategoryFilter('all');
+                      setBlackberryCategoryFilter('all');
                       if (typeof window !== "undefined") {
                         window.history.pushState(null, "", route.href);
                         document.title = route.title;
@@ -206,6 +260,33 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
                   {shopifyStats.usGlobalUnicorns} <span style={{ fontSize: "1rem", fontWeight: 400 }}>🇺🇸</span>
                 </div>
                 <div style={{ fontFamily: "'Roboto Mono'", fontSize: "0.6rem", textTransform: "uppercase", letterSpacing: "0.1em", opacity: 0.7, marginTop: "0.25rem" }}>US / Global Unicorns</div>
+              </div>
+            </>
+          ) : activeRootKey === "blackberry" ? (
+            <>
+              <div style={{ borderLeft: "1px solid rgba(255,255,255,0.15)", paddingLeft: "1.5rem" }}>
+                <div style={{ fontFamily: "'Playfair Display', serif", fontSize: "2rem", fontWeight: 700, lineHeight: 1, color: "#FB923C" }}>
+                  {blackberryStats.alumni}
+                </div>
+                <div style={{ fontFamily: "'Roboto Mono'", fontSize: "0.6rem", textTransform: "uppercase", letterSpacing: "0.1em", opacity: 0.7, marginTop: "0.25rem" }}>Alumni Startups</div>
+              </div>
+              <div style={{ borderLeft: "1px solid rgba(255,255,255,0.15)", paddingLeft: "1.5rem" }}>
+                <div style={{ fontFamily: "'Playfair Display', serif", fontSize: "2rem", fontWeight: 700, lineHeight: 1, color: "#60A5FA" }}>
+                  {blackberryStats.fundsAndInstitutes}
+                </div>
+                <div style={{ fontFamily: "'Roboto Mono'", fontSize: "0.6rem", textTransform: "uppercase", letterSpacing: "0.1em", opacity: 0.7, marginTop: "0.25rem" }}>VC Funds & Institutes</div>
+              </div>
+              <div style={{ borderLeft: "1px solid rgba(255,255,255,0.15)", paddingLeft: "1.5rem" }}>
+                <div style={{ fontFamily: "'Playfair Display', serif", fontSize: "2rem", fontWeight: 700, lineHeight: 1, color: "#C084FC" }}>
+                  {blackberryStats.acquired}
+                </div>
+                <div style={{ fontFamily: "'Roboto Mono'", fontSize: "0.6rem", textTransform: "uppercase", letterSpacing: "0.1em", opacity: 0.7, marginTop: "0.25rem" }}>Acquired</div>
+              </div>
+              <div style={{ borderLeft: "1px solid rgba(255,255,255,0.15)", paddingLeft: "1.5rem" }}>
+                <div style={{ fontFamily: "'Playfair Display', serif", fontSize: "2rem", fontWeight: 700, lineHeight: 1, color: "var(--gold)" }}>
+                  {blackberryStats.unicorns} <span style={{ fontSize: "1rem", fontWeight: 400 }}>🇨🇦</span>
+                </div>
+                <div style={{ fontFamily: "'Roboto Mono'", fontSize: "0.6rem", textTransform: "uppercase", letterSpacing: "0.1em", opacity: 0.7, marginTop: "0.25rem" }}>Canadian Unicorns</div>
               </div>
             </>
           ) : (
@@ -336,6 +417,134 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
         </div>
       )}
 
+      {/* ── BlackBerry Inclusion & Exclusion Criteria Box ── */}
+      {activeRootKey === "blackberry" && (
+        <div style={{
+          margin: "1rem 0 1.25rem 0",
+          padding: "1.25rem 1.5rem",
+          background: "var(--paper-warm)",
+          border: "1px solid var(--border)",
+          borderRadius: "8px",
+        }}>
+          <div style={{
+            fontFamily: "'Roboto Mono'",
+            fontSize: "0.7rem",
+            fontWeight: 600,
+            textTransform: "uppercase",
+            letterSpacing: "0.06em",
+            color: "var(--red)",
+            marginBottom: "0.85rem",
+            paddingBottom: "0.6rem",
+            borderBottom: "1px solid var(--border-light)"
+          }}>
+            First Draft · Preliminary Dataset — Additional sources pending; feedback & contributions welcome
+          </div>
+          <div style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
+            gap: "1.5rem"
+          }}>
+            <div>
+              <h4 style={{ margin: "0 0 0.5rem 0", fontSize: "0.95rem", color: "#065F46", display: "flex", alignItems: "center", gap: "0.4rem" }}>
+                <span>✅</span> <strong>Inclusion Criteria</strong>
+              </h4>
+              <ul style={{ margin: 0, paddingLeft: "1.2rem", fontSize: "0.82rem", lineHeight: 1.55, color: "var(--slate)" }}>
+                <li>
+                  <strong>Alumni-Founded Startups:</strong> Companies founded or co-founded by former BlackBerry / Research In Motion (RIM) engineers, product leaders, and executives.
+                </li>
+                <li>
+                  <strong>Acquired & Closed Alumni Ventures:</strong> Notable alumni exits (e.g., Magnet Forensics, Auvik Networks, Kindred AI, Well.ca, Rypple, Panacis) as well as documented closed startups (marked <code>[CLOSED]</code> in this preliminary draft) are included for historical completeness.
+                </li>
+                <li>
+                  <strong>Founder-Backed VC Funds & Research Institutes:</strong> Institutional anchors directly endowed or launched by BlackBerry co-founders (Quantum Valley Investments, Perimeter Institute for Theoretical Physics, and CIGI).
+                </li>
+                <li>
+                  <strong>Preliminary Working Draft:</strong> First-draft dataset of 29 documented entities; further sources are being examined to expand coverage.
+                </li>
+              </ul>
+            </div>
+
+            <div style={{ borderLeft: "1px solid var(--border-light)", paddingLeft: "1.5rem" }}>
+              <h4 style={{ margin: "0 0 0.5rem 0", fontSize: "0.95rem", color: "#991B1B", display: "flex", alignItems: "center", gap: "0.4rem" }}>
+                <span>🚫</span> <strong>Exclusion Criteria</strong>
+              </h4>
+              <ul style={{ margin: 0, paddingLeft: "1.2rem", fontSize: "0.82rem", lineHeight: 1.55, color: "var(--slate)" }}>
+                <li>
+                  <strong>Unaffiliated Waterloo Ecosystem Companies:</strong> Waterloo-region startups or university spinouts without a documented BlackBerry / RIM founder or co-founder lineage.
+                </li>
+                <li>
+                  <strong>Non-Founder Employees & Advisors:</strong> Ventures where BlackBerry alumni participated solely as later-stage employees, advisors, or minor non-lead angel investors rather than founders or institutional creators.
+                </li>
+                <li>
+                  <strong>Unverified / Pending Submissions:</strong> Companies whose BlackBerry connection, founding year, or status has not yet been verified across primary sources.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* ── BlackBerry Interactive Category Filters ── */}
+      {activeRootKey === "blackberry" && (
+        <div style={{
+          display: "flex",
+          justifyContent: "space-between",
+          alignItems: "center",
+          flexWrap: "wrap",
+          gap: "1rem",
+          marginBottom: "1rem",
+          padding: "0.75rem 1rem",
+          background: "#F8FAFC",
+          borderRadius: "6px",
+          border: "1px solid var(--border)"
+        }}>
+          <div style={{ display: "flex", gap: "0.4rem", flexWrap: "wrap" }}>
+            <button
+              onClick={() => setBlackberryCategoryFilter('all')}
+              style={filterBtnStyle(blackberryCategoryFilter === 'all', '#0F172A')}
+            >
+              All Entities ({blackberryStats.spinoffs})
+            </button>
+            <button
+              onClick={() => setBlackberryCategoryFilter('alumni')}
+              style={filterBtnStyle(blackberryCategoryFilter === 'alumni', '#EA580C')}
+            >
+              🟠 Alumni Startups ({blackberryStats.alumni})
+            </button>
+            <button
+              onClick={() => setBlackberryCategoryFilter('vc_fund')}
+              style={filterBtnStyle(blackberryCategoryFilter === 'vc_fund', '#059669')}
+            >
+              🟢 Alumni VC Funds ({blackberryStats.vcFunds})
+            </button>
+            <button
+              onClick={() => setBlackberryCategoryFilter('institute')}
+              style={filterBtnStyle(blackberryCategoryFilter === 'institute', '#2563EB')}
+            >
+              🔵 Research Institutes ({blackberryStats.institutes})
+            </button>
+            <button
+              onClick={() => setBlackberryCategoryFilter('unicorns')}
+              style={filterBtnStyle(blackberryCategoryFilter === 'unicorns', '#F59E0B')}
+            >
+              ★ 🇨🇦 Canadian Unicorns ({blackberryStats.unicorns})
+            </button>
+            <button
+              onClick={() => setBlackberryCategoryFilter('acquired')}
+              style={filterBtnStyle(blackberryCategoryFilter === 'acquired', '#7C3AED')}
+            >
+              📦 Acquired ({blackberryStats.acquired})
+            </button>
+            <button
+              onClick={() => setBlackberryCategoryFilter('closed')}
+              style={filterBtnStyle(blackberryCategoryFilter === 'closed', '#475569')}
+            >
+              ⚫ Closed ({blackberryStats.closed})
+            </button>
+          </div>
+        </div>
+      )}
+
       {/* ── Tree & Side Panel Drawer ── */}
       <div style={{ display: "grid", gridTemplateColumns: selectedNode ? "1fr 340px" : "1fr", gap: "1.5rem", transition: "all 0.3s ease" }}>
         <div className="card" style={{ padding: "1rem", minHeight: "650px", display: "flex", flexDirection: "column" }}>
@@ -356,14 +565,40 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
             }}>
               <div style={{ display: "flex", justifyContent: "space-between", marginBottom: "0.75rem", alignItems: "center" }}>
                 <span className="badge" style={{
-                  background: selectedNode.category === 'alumni' ? "rgba(234, 88, 12, 0.25)" : (selectedNode.category === 'strategic_partner' ? "rgba(37, 99, 235, 0.25)" : (selectedNode.category === 'lead_investment' ? "rgba(5, 150, 105, 0.25)" : "rgba(255,255,255,0.15)")),
-                  color: selectedNode.category === 'alumni' ? "#FFEDD5" : (selectedNode.category === 'strategic_partner' ? "#BFDBFE" : (selectedNode.category === 'lead_investment' ? "#A7F3D0" : "white")),
+                  background: selectedNode.status === 'closed'
+                    ? "rgba(148, 163, 184, 0.25)"
+                    : selectedNode.category === 'alumni'
+                      ? "rgba(234, 88, 12, 0.25)"
+                      : (selectedNode.category === 'strategic_partner' || selectedNode.category === 'institute')
+                        ? "rgba(37, 99, 235, 0.25)"
+                        : (selectedNode.category === 'lead_investment' || selectedNode.category === 'vc_fund')
+                          ? "rgba(5, 150, 105, 0.25)"
+                          : "rgba(255,255,255,0.15)",
+                  color: selectedNode.status === 'closed'
+                    ? "#CBD5E1"
+                    : selectedNode.category === 'alumni'
+                      ? "#FFEDD5"
+                      : (selectedNode.category === 'strategic_partner' || selectedNode.category === 'institute')
+                        ? "#BFDBFE"
+                        : (selectedNode.category === 'lead_investment' || selectedNode.category === 'vc_fund')
+                          ? "#A7F3D0"
+                          : "white",
                   fontSize: "0.7rem",
                   padding: "0.25rem 0.6rem",
                   borderRadius: "4px",
                   fontWeight: 600
                 }}>
-                  {selectedNode.category === 'alumni' ? 'ALUMNI STARTUP' : (selectedNode.category === 'strategic_partner' ? 'VENTURES PARTNER' : (selectedNode.category === 'lead_investment' ? 'LEAD INVESTMENT' : selectedNode.type.toUpperCase()))}
+                  {selectedNode.category === 'alumni'
+                    ? (selectedNode.status === 'closed' ? 'ALUMNI STARTUP (CLOSED)' : 'ALUMNI STARTUP')
+                    : selectedNode.category === 'strategic_partner'
+                      ? 'VENTURES PARTNER'
+                      : selectedNode.category === 'lead_investment'
+                        ? 'LEAD INVESTMENT'
+                        : selectedNode.category === 'vc_fund'
+                          ? 'ALUMNI VC FUND'
+                          : selectedNode.category === 'institute'
+                            ? 'ALUMNI INSTITUTE'
+                            : selectedNode.type.toUpperCase()}
                 </span>
                 <button 
                   onClick={() => setSelectedNode(null)}
@@ -383,12 +618,12 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
                 {selectedNode.description}
               </div>
 
-              {selectedNode.shopifyConnection && (
+              {(selectedNode.connection || selectedNode.shopifyConnection) && (
                 <div style={{ borderTop: "1px solid rgba(255,255,255,0.12)", paddingTop: "0.75rem", marginBottom: "0.75rem" }}>
                   <div className="data-label" style={{ color: "rgba(255,255,255,0.5)", fontSize: "0.65rem", textTransform: "uppercase", letterSpacing: "0.05em", marginBottom: "0.2rem" }}>
-                    {activeRootKey === "shopify" ? "Shopify Connection" : "Anchor Connection"}
+                    {activeRootKey === "shopify" ? "Shopify Connection" : activeRootKey === "blackberry" ? "BlackBerry Connection" : "Anchor Connection"}
                   </div>
-                  <div style={{ fontSize: "0.82rem", color: "#E2E8F0" }}>{selectedNode.shopifyConnection}</div>
+                  <div style={{ fontSize: "0.82rem", color: "#E2E8F0" }}>{selectedNode.connection || selectedNode.shopifyConnection}</div>
                 </div>
               )}
 
@@ -419,14 +654,16 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
                   border: activeRootKey === 'shopify' && selectedNode.unicornRegion !== 'Canadian' ? "1px solid #3B82F6" : "1px solid #F59E0B" 
                 }}>
                   <div style={{ fontSize: "0.75rem", color: activeRootKey === 'shopify' && selectedNode.unicornRegion !== 'Canadian' ? "#60A5FA" : "#F59E0B", fontWeight: 700, display: "flex", alignItems: "center", gap: "0.3rem" }}>
-                    <span>★</span> {activeRootKey === 'shopify' ? (selectedNode.unicornRegion === 'Canadian' ? '🇨🇦 CANADIAN UNICORN' : '🇺🇸 US / GLOBAL STRATEGIC UNICORN') : 'UNICORN-CLASS'} ($1B+ Valuation)
+                    <span>★</span> {activeRootKey === 'shopify' ? (selectedNode.unicornRegion === 'Canadian' ? '🇨🇦 CANADIAN UNICORN' : '🇺🇸 US / GLOBAL STRATEGIC UNICORN') : activeRootKey === 'blackberry' ? '🇨🇦 CANADIAN UNICORN' : 'UNICORN-CLASS'} ($1B+ Valuation)
                   </div>
                   <div style={{ fontSize: "0.78rem", opacity: 0.85, marginTop: "0.25rem" }}>
                     {activeRootKey === 'shopify' 
                       ? (selectedNode.unicornRegion === 'Canadian' 
                           ? 'Confirmed Canadian Unicorn listed on the national leadership ledger.' 
                           : 'International portfolio unicorn backed by Shopify Ventures / partner integration.')
-                      : 'Unicorn-class company originating from anchor ecosystem lineage.'}
+                      : activeRootKey === 'blackberry'
+                        ? 'Confirmed Canadian Unicorn listed on the national leadership ledger.'
+                        : 'Unicorn-class company originating from anchor ecosystem lineage.'}
                   </div>
                 </div>
               )}
@@ -449,6 +686,11 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
               strategic equity investments by Shopify Ventures, or executive angel lead positions. 
               This visualization tracks the <strong>Shopify Compounding Effect</strong>—how a single commerce hub seeds dozens of high-value ventures across global markets.
             </>
+          ) : activeRootKey === "blackberry" ? (
+            <>
+              founder-backed venture funds such as Quantum Valley Investments, and globally renowned research institutes including the Perimeter Institute for Theoretical Physics and CIGI. 
+              This visualization tracks the <strong>BlackBerry Compounding Effect</strong>—how Waterloo’s mobile pioneer seeded a multi-generational deep-tech, cybersecurity, and IoT ecosystem across Canada and beyond.
+            </>
           ) : (
             <>
               executive angel investments, or institutional tech lineage. 
@@ -470,6 +712,32 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
           {activeRootKey === "shopify" ? (
             <span style={{ lineHeight: "1.5" }}>
               Shopify compounding tree dataset curated courtesy of Larry MacDonald (working copy of 81 companies, mid-2026). If any corrections are needed, send them to{" "}
+              <a href="mailto:admin@unicornnorth.com" style={{ color: "var(--red)", textDecoration: "underline" }}>
+                admin@unicornnorth.com
+              </a>
+              . Learn more in Larry MacDonald’s book,{" "}
+              <a
+                href="https://www.amazon.ca/Shopify-Story-commerce-Empowering-Entrepreneurs/dp/1770417494"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ color: "var(--red)", textDecoration: "underline" }}
+              >
+                The Shopify Story
+              </a>{" "}
+              and his blog,{" "}
+              <a
+                href="https://shopify1000.substack.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ color: "var(--red)", textDecoration: "underline" }}
+              >
+                Shopify’s Journey
+              </a>
+              .
+            </span>
+          ) : activeRootKey === "blackberry" ? (
+            <span style={{ lineHeight: "1.5" }}>
+              BlackBerry legacy tree dataset (first draft of 29 alumni startups, VC funds, and research institutes) curated courtesy of Larry MacDonald, drawing on community sources including LinkedIn posts by Tri Ho (Co-Founder, Futurify) — further sources pending. Feedback, additions, and corrections are welcome at{" "}
               <a href="mailto:admin@unicornnorth.com" style={{ color: "var(--red)", textDecoration: "underline" }}>
                 admin@unicornnorth.com
               </a>
