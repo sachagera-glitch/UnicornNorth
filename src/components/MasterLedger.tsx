@@ -206,7 +206,7 @@ export default function MasterLedger({ data }: { data: UnicornRow[] }) {
         letterSpacing: "0.02em",
         textAlign: "left"
       }}>
-        * Inflation adjusted to 2025 CAD based on peak market cap.<br/>
+        * Inflation-adjusted to 2026 CAD based on peak valuation. Annual CPI adjustments are applied each December using Statistics Canada All-Items CPI (+2.7% for 2026) to companies older than 12 months; companies added or refreshed within the prior 12 months remain at their last reported valuation until the following December, and publicly traded companies are audited annually for new all-time peak market caps.<br/>
         ** Decades indicate when this peak was achieved.<br/>
         *** For private companies, valuations are estimated based on ecosystem research.
       </div>

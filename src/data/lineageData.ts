@@ -1699,7 +1699,7 @@ export const BLACKBERRY_DATA: LineageNode[] = [
     name: 'BlackBerry (RIM)',
     type: 'company',
     year: 1984,
-    description: "Founded as Research In Motion in Waterloo, Ontario — pioneered mobile computing and smartphones, peaking at $130B (2025 CAD) and seeding Waterloo's deep-tech ecosystem.",
+    description: "Founded as Research In Motion in Waterloo, Ontario — pioneered mobile computing and smartphones, peaking at $133.5B (2026 CAD) and seeding Waterloo's deep-tech ecosystem.",
     relationship: 'Root Entity',
     isUnicorn: true,
     unicornRegion: 'Canadian',

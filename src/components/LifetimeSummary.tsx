@@ -66,7 +66,7 @@ export default function LifetimeSummary(props: LifetimeSummaryProps) {
         letterSpacing: "0.02em",
         textAlign: "left"
       }}>
-        * Inflation adjusted to 2025 CAD based on peak market cap.
+        * Inflation-adjusted to 2026 CAD based on peak market cap (updated annually each December via Statistics Canada All-Items CPI for entries older than 12 months; public companies audited annually for new peaks).
       </div>
     </section>
   );

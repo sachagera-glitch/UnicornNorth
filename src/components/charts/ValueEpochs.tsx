@@ -122,8 +122,8 @@ export default function ValueEpochs({ unicorns }: ValueEpochsProps) {
           }
         } else {
           // Modern Sector Logic
-          // Ramp up from founded to peak (assuming peak is near now/2025)
-          const peakYear = 2025;
+          // Ramp up from founded to peak (assuming peak is near now/2026)
+          const peakYear = 2026;
           if (year < founded) {
             currentContrib = 0;
           } else if (year <= peakYear) {

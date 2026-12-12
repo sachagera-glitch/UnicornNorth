@@ -31,7 +31,7 @@ export default function CmaAggregates({ unicorns, cmaMetadata, onSelectHub }: Pr
       <div className="section-header">
         <h2>Tech Hub Prominence</h2>
         <div className="divider" />
-        <p>Aggregate lifetime peak valuation of unicorns founded or HQ'd within the city, adjusted to 2025 constant CAD.</p>
+        <p>Aggregate lifetime peak valuation of unicorns founded or HQ'd within the city, adjusted to 2026 constant CAD (inflation-adjusted annually each December via Statistics Canada CPI).</p>
       </div>
 
       <div style={{ display: "grid", gap: "0.75rem" }}>

@@ -1,0 +1,732 @@
+{
+  "lastAnnualAdjustment": {
+    "date": "2026-12-12",
+    "targetYear": 2026,
+    "cpiRatePercent": 2.7,
+    "source": "Statistics Canada Table 18-10-0004-01 (CPP rolling 12-month CPI / FY2026 avg)"
+  },
+  "unicorns": {
+    "Nortel / BNR": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "JDS Uniphase (JDSU)": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Shopify": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "BlackBerry (RIM)": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Constellation Software": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Celestica": {
+      "valuationDate": "2026-06-02",
+      "valuationYear": 2026,
+      "basis": "2026-public-peak"
+    },
+    "CGI Inc.": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "360networks": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Digital Equipment (Canada)": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Newbridge Networks": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Lightspeed Commerce": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Nuvei": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "OpenText": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "AbCellera Biologics": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Xanadu": {
+      "valuationDate": "2026-04-15",
+      "valuationYear": 2026,
+      "basis": "2026-public-peak"
+    },
+    "ATI Technologies": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Hut 8 Corp": {
+      "valuationDate": "2026-06-02",
+      "valuationYear": 2026,
+      "basis": "2026-public-peak"
+    },
+    "Dapper Labs": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Cognos": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Telesat": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "1Password": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Telus International (TIXT)": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Cohere": {
+      "valuationDate": "2026-10-30",
+      "valuationYear": 2026,
+      "basis": "2026-private-round"
+    },
+    "Hopper": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "MDS Nordion": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Kinaxis": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Corel (Alludo)": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "PointClickCare": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Lumonics": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Wealthsimple": {
+      "valuationDate": "2026-10-30",
+      "valuationYear": 2026,
+      "basis": "2026-private-round"
+    },
+    "SSENSE": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Geotab": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "EXFO": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "LayerZero Labs": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Blockstream": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Clio": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Waabi": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Verafin": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "ApplyBoard": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "MDA Space": {
+      "valuationDate": "2026-05-27",
+      "valuationYear": 2026,
+      "basis": "2026-public-peak"
+    },
+    "Tenstorrent": {
+      "valuationDate": "2026-12-04",
+      "valuationYear": 2026,
+      "basis": "2026-private-round"
+    },
+    "Mitel": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Entrust": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Fullscript": {
+      "valuationDate": "2026-10-30",
+      "valuationYear": 2026,
+      "basis": "2026-private-round"
+    },
+    "StackAdapt": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "N-able": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Docebo": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Caseware": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Meropost": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Valsoft Corp": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Plusgrade": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Clearco": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "SHL Systemhouse": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Dye & Durham": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Article": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "FGF Brands": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Tailscale": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Ross Video": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Trulioo": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "WiLAN": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Cority": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Global Relay": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Jobber": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Nexii": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Paper Education": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Converge Technology Solutions": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Magnet Forensics": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Assent": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Jane Software": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Zarlink": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Thinkific": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Ada": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Fulcrum (Hummingbird)": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "eSentire": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Hootsuite": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Kik": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Prophix": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "BlueCat Networks": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "SOTI": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Semios": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Svante": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Visier": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "FreshBooks": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Benevity": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Axelar": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Neo Financial": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Coveo": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Vena Solutions": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Vention": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Koho Financial": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Dragonwave": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "GaN Systems": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "League": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "WELL Health": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-public-peak"
+    },
+    "Prodigy Education": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "TouchBistro": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "GeoComply": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Figment": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "LeddarTech": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Banyon Software": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Farmers Edge": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Copperleaf Technologies": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Nord Quantique": {
+      "valuationDate": "2026-05-15",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Photonic": {
+      "valuationDate": "2026-05-15",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Turbopuffer": {
+      "valuationDate": "2026-05-22",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Beacon Software": {
+      "valuationDate": "2026-12-04",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Nesto": {
+      "valuationDate": "2026-06-13",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Calian Group": {
+      "valuationDate": "2026-06-13",
+      "valuationYear": 2026,
+      "basis": "2026-public-peak"
+    },
+    "Ranovus": {
+      "valuationDate": "2026-06-20",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Eddyfi Technologies": {
+      "valuationDate": "2026-06-20",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "UniUni": {
+      "valuationDate": "2026-06-30",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Super.com": {
+      "valuationDate": "2026-07-10",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "CoolIT Systems": {
+      "valuationDate": "2026-07-19",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Miovision": {
+      "valuationDate": "2026-10-11",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Solink": {
+      "valuationDate": "2026-10-30",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Clarity (formerly Hiive)": {
+      "valuationDate": "2026-11-01",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Propel Holdings": {
+      "valuationDate": "2026-11-01",
+      "valuationYear": 2026,
+      "basis": "2026-public-peak"
+    },
+    "Hostaway": {
+      "valuationDate": "2026-11-01",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Blue J": {
+      "valuationDate": "2026-11-11",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Taalas": {
+      "valuationDate": "2026-12-04",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Kepler Communications": {
+      "valuationDate": "2026-12-04",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Clutch": {
+      "valuationDate": "2026-12-11",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "AlayaCare": {
+      "valuationDate": "2026-12-11",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    }
+  },
+  "cusp": {
+    "Solace": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Mindbridge.ai": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Dominion Dynamics": {
+      "valuationDate": "2026-06-30",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Field Effect Software": {
+      "valuationDate": "2026-10-04",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Subterra": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Salt XC": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Ecopia AI": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Float Financial": {
+      "valuationDate": "2026-10-11",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Klue": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Vendasta": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Vidyard": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Certn": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Kardium": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Cyclic Materials": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Eavor Technologies": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "GHGSat": {
+      "valuationDate": "2026-12-12",
+      "valuationYear": 2026,
+      "basis": "2026-cpi-adjusted"
+    },
+    "Blackline Safety": {
+      "valuationDate": "2026-06-30",
+      "valuationYear": 2026,
+      "basis": "2026-take-private"
+    },
+    "Colab Software": {
+      "valuationDate": "2026-08-03",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Spellbook": {
+      "valuationDate": "2026-08-03",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Electrovaya": {
+      "valuationDate": "2026-11-01",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    },
+    "Relay": {
+      "valuationDate": "2026-11-01",
+      "valuationYear": 2026,
+      "basis": "2026-new-addition"
+    }
+  }
+}

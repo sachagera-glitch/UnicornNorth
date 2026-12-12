@@ -3,24 +3,23 @@
 import { ScatterChart, Scatter, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, ZAxis } from "recharts";
 
 const cuspData = [
-  { name: "Solace", cma: "Ottawa-Gatineau", val: 600, growth: 70, sector: "Deep-Tech" },
-  { name: "Mindbridge.ai", cma: "Ottawa-Gatineau", val: 550, growth: 60, sector: "Deep-Tech" },
+  { name: "Solace", cma: "Ottawa-Gatineau", val: 616, growth: 70, sector: "Deep-Tech" },
+  { name: "Mindbridge.ai", cma: "Ottawa-Gatineau", val: 565, growth: 60, sector: "Deep-Tech" },
   { name: "Dominion Dynamics", cma: "Ottawa-Gatineau", val: 550, growth: 90, sector: "Defence Technology" },
   { name: "Field Effect Software", cma: "Ottawa-Gatineau", val: 500, growth: 100, sector: "Cybersecurity" },
-  { name: "Subterra", cma: "Toronto", val: 650, growth: 75, sector: "CleanTech" },
-  { name: "Salt XC", cma: "Toronto", val: 500, growth: 65, sector: "MarTech" },
-  { name: "Ecopia AI", cma: "Toronto", val: 600, growth: 80, sector: "AI" },
+  { name: "Subterra", cma: "Toronto", val: 668, growth: 75, sector: "CleanTech" },
+  { name: "Salt XC", cma: "Toronto", val: 514, growth: 65, sector: "MarTech" },
+  { name: "Ecopia AI", cma: "Toronto", val: 616, growth: 80, sector: "AI" },
   { name: "Float Financial", cma: "Toronto", val: 550, growth: 42.4, sector: "Fintech" },
-  { name: "Klue", cma: "Vancouver", val: 750, growth: 85, sector: "SaaS" },
-  { name: "Bench", cma: "Vancouver", val: 600, growth: 55, sector: "Fintech" },
-  { name: "Vendasta", cma: "Saskatoon", val: 700, growth: 65, sector: "SaaS" },
-  { name: "Vidyard", cma: "Waterloo-Kitchener-C", val: 600, growth: 60, sector: "MarTech" },
-  { name: "Certn", cma: "Victoria", val: 600, growth: 75, sector: "Trust & ID" },
-  { name: "Kardium", cma: "Vancouver", val: 600, growth: 70, sector: "Medtech" },
-  { name: "Cyclic Materials", cma: "Toronto", val: 700, growth: 85, sector: "Cleantech" },
-  { name: "Eavor Technologies", cma: "Calgary", val: 650, growth: 90, sector: "Energy-Tech" },
-  { name: "GHGSat", cma: "Montréal", val: 600, growth: 65, sector: "Spacetech" },
-  { name: "Blackline Safety", cma: "Calgary", val: 510, growth: 60, sector: "IoT/Safety" },
+  { name: "Klue", cma: "Vancouver", val: 770, growth: 85, sector: "SaaS" },
+  { name: "Vendasta", cma: "Saskatoon", val: 719, growth: 65, sector: "SaaS" },
+  { name: "Vidyard", cma: "Waterloo-Kitchener-C", val: 616, growth: 60, sector: "MarTech" },
+  { name: "Certn", cma: "Victoria", val: 616, growth: 75, sector: "Trust & ID" },
+  { name: "Kardium", cma: "Vancouver", val: 616, growth: 70, sector: "Medtech" },
+  { name: "Cyclic Materials", cma: "Toronto", val: 719, growth: 85, sector: "Cleantech" },
+  { name: "Eavor Technologies", cma: "Calgary", val: 668, growth: 90, sector: "Energy-Tech" },
+  { name: "GHGSat", cma: "Montréal", val: 616, growth: 65, sector: "Spacetech" },
+  { name: "Blackline Safety", cma: "Calgary", val: 850, growth: 60, sector: "IoT/Safety" },
   { name: "Colab Software", cma: "St. John's", val: 700, growth: 80, sector: "Engineering Software" },
   { name: "Spellbook", cma: "St. John's", val: 490, growth: 85, sector: "Legal AI" },
   { name: "Electrovaya", cma: "Toronto", val: 700, growth: 70, sector: "Energy Storage / Batteries" },
@@ -101,6 +100,19 @@ export default function SuccessorRadar() {
             />
           </ScatterChart>
         </ResponsiveContainer>
+      </div>
+      <div
+        style={{
+          marginTop: "0.75rem",
+          fontSize: "0.65rem",
+          fontFamily: "'Roboto Mono'",
+          color: "var(--text-secondary)",
+          opacity: 0.8,
+          letterSpacing: "0.02em",
+          textAlign: "left",
+        }}
+      >
+        * Estimated valuations are inflation-adjusted to 2026 CAD annually each December using Statistics Canada All-Items CPI (+2.7% for 2026) for companies older than 12 months. Companies added or refreshed within the prior 12 months remain at their last reported valuation until the following December, and publicly traded Radar companies are audited annually for new peak market caps.
       </div>
     </section>
   );
