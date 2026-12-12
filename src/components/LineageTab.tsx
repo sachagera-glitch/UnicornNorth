@@ -93,8 +93,8 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
     const alumniCount = companies.filter(n => n.category === 'alumni' && (n.alumniTenureYears || 0) >= 2).length;
     const partnerCount = companies.filter(n => n.category === 'strategic_partner').length;
     const leadCount = companies.filter(n => n.category === 'lead_investment').length;
-    const canadianUnicornCount = d.filter(n => n.isUnicorn && n.unicornRegion === 'Canadian').length;
-    const usGlobalUnicornCount = d.filter(n => n.isUnicorn && n.unicornRegion === 'US / Global').length;
+    const canadianUnicornCount = companies.filter(n => n.isUnicorn && n.unicornRegion === 'Canadian').length;
+    const usGlobalUnicornCount = companies.filter(n => n.isUnicorn && n.unicornRegion === 'US / Global').length;
     const acquiredCount = companies.filter(n => n.status === 'acquired').length;
     return {
       total: companies.length + 1,
@@ -115,7 +115,7 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
     const alumniCount = entities.filter(n => n.category === 'alumni').length;
     const vcFundCount = entities.filter(n => n.category === 'vc_fund').length;
     const instituteCount = entities.filter(n => n.category === 'institute').length;
-    const unicornCount = d.filter(n => n.isUnicorn).length;
+    const unicornCount = entities.filter(n => n.isUnicorn).length;
     const acquiredCount = entities.filter(n => n.status === 'acquired').length;
     const closedCount = entities.filter(n => n.status === 'closed').length;
     return {
@@ -136,14 +136,14 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
       return {
         total: currentTreeData.length,
         companies: currentTreeData.filter(n => n.type === 'company' && n.id !== 'shopify').length,
-        unicorns: currentTreeData.filter(n => n.isUnicorn).length
+        unicorns: currentTreeData.filter(n => n.isUnicorn && n.id !== 'shopify').length
       };
     }
     if (activeRootKey === "blackberry") {
       return {
         total: currentTreeData.length,
         companies: currentTreeData.filter(n => n.type === 'company' && n.id !== 'blackberry').length,
-        unicorns: currentTreeData.filter(n => n.isUnicorn).length
+        unicorns: currentTreeData.filter(n => n.isUnicorn && n.id !== 'blackberry').length
       };
     }
     const d = activeRoot.data || [];
@@ -253,7 +253,9 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
                 <div style={{ fontFamily: "'Playfair Display', serif", fontSize: "2rem", fontWeight: 700, lineHeight: 1, color: "var(--gold)" }}>
                   {shopifyStats.canadianUnicorns} <span style={{ fontSize: "1rem", fontWeight: 400 }}>🇨🇦</span>
                 </div>
-                <div style={{ fontFamily: "'Roboto Mono'", fontSize: "0.6rem", textTransform: "uppercase", letterSpacing: "0.1em", opacity: 0.7, marginTop: "0.25rem" }}>Canadian Unicorns</div>
+                <div style={{ fontFamily: "'Roboto Mono'", fontSize: "0.6rem", textTransform: "uppercase", letterSpacing: "0.1em", opacity: 0.7, marginTop: "0.25rem" }}>
+                  {shopifyStats.canadianUnicorns === 1 ? "Canadian Unicorn" : "Canadian Unicorns"} (Excl. Shopify)
+                </div>
               </div>
               <div style={{ borderLeft: "1px solid rgba(255,255,255,0.15)", paddingLeft: "1.5rem" }}>
                 <div style={{ fontFamily: "'Playfair Display', serif", fontSize: "2rem", fontWeight: 700, lineHeight: 1, color: "#93C5FD" }}>
@@ -286,7 +288,9 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
                 <div style={{ fontFamily: "'Playfair Display', serif", fontSize: "2rem", fontWeight: 700, lineHeight: 1, color: "var(--gold)" }}>
                   {blackberryStats.unicorns} <span style={{ fontSize: "1rem", fontWeight: 400 }}>🇨🇦</span>
                 </div>
-                <div style={{ fontFamily: "'Roboto Mono'", fontSize: "0.6rem", textTransform: "uppercase", letterSpacing: "0.1em", opacity: 0.7, marginTop: "0.25rem" }}>Canadian Unicorns</div>
+                <div style={{ fontFamily: "'Roboto Mono'", fontSize: "0.6rem", textTransform: "uppercase", letterSpacing: "0.1em", opacity: 0.7, marginTop: "0.25rem" }}>
+                  {blackberryStats.unicorns === 1 ? "Canadian Unicorn" : "Canadian Unicorns"} (Excl. BlackBerry)
+                </div>
               </div>
             </>
           ) : (
@@ -351,6 +355,9 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
               <li>
                 <strong>Generic 3rd-Party App Store Tools:</strong> Unaffiliated App Store developers without strategic equity investment, alumni leadership, or official preferred supplier status.
               </li>
+              <li>
+                <strong>Root Entity in Unicorn Counts:</strong> Shopify itself is displayed as the root anchor of the tree, but is excluded from the Canadian Unicorn count (which counts only spinoff/ecosystem Canadian unicorns such as Turbopuffer).
+              </li>
             </ul>
           </div>
         </div>
@@ -399,7 +406,7 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
               onClick={() => setShopifyCategoryFilter('canadian_unicorns')}
               style={filterBtnStyle(shopifyCategoryFilter === 'canadian_unicorns', '#F59E0B')}
             >
-              ★ 🇨🇦 Canadian Unicorns ({shopifyStats.canadianUnicorns})
+              ★ 🇨🇦 {shopifyStats.canadianUnicorns === 1 ? "Canadian Unicorn" : "Canadian Unicorns"} ({shopifyStats.canadianUnicorns} · excl. Shopify)
             </button>
             <button
               onClick={() => setShopifyCategoryFilter('us_global_unicorns')}
@@ -481,6 +488,9 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
                 <li>
                   <strong>Unverified / Pending Submissions:</strong> Companies whose BlackBerry connection, founding year, or status has not yet been verified across primary sources.
                 </li>
+                <li>
+                  <strong>Root Entity in Unicorn Counts:</strong> BlackBerry (RIM) itself is displayed as the root anchor of the tree, but is excluded from the Canadian Unicorn count (which counts only alumni-founded Canadian unicorns such as Magnet Forensics).
+                </li>
               </ul>
             </div>
           </div>
@@ -530,7 +540,7 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
               onClick={() => setBlackberryCategoryFilter('unicorns')}
               style={filterBtnStyle(blackberryCategoryFilter === 'unicorns', '#F59E0B')}
             >
-              ★ 🇨🇦 Canadian Unicorns ({blackberryStats.unicorns})
+              ★ 🇨🇦 {blackberryStats.unicorns === 1 ? "Canadian Unicorn" : "Canadian Unicorns"} ({blackberryStats.unicorns} · excl. BlackBerry)
             </button>
             <button
               onClick={() => setBlackberryCategoryFilter('acquired')}
@@ -660,13 +670,15 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
                     <span>★</span> {activeRootKey === 'shopify' ? (selectedNode.unicornRegion === 'Canadian' ? '🇨🇦 CANADIAN UNICORN' : '🇺🇸 US / GLOBAL STRATEGIC UNICORN') : activeRootKey === 'blackberry' ? '🇨🇦 CANADIAN UNICORN' : 'UNICORN-CLASS'} ($1B+ Valuation)
                   </div>
                   <div style={{ fontSize: "0.78rem", opacity: 0.85, marginTop: "0.25rem" }}>
-                    {activeRootKey === 'shopify' 
-                      ? (selectedNode.unicornRegion === 'Canadian' 
-                          ? 'Confirmed Canadian Unicorn listed on the national leadership ledger.' 
-                          : 'International portfolio unicorn backed by Shopify Ventures / partner integration.')
-                      : activeRootKey === 'blackberry'
-                        ? 'Confirmed Canadian Unicorn listed on the national leadership ledger.'
-                        : 'Unicorn-class company originating from anchor ecosystem lineage.'}
+                    {selectedNode.id === 'shopify' || selectedNode.id === 'blackberry'
+                      ? 'Root anchor entity — confirmed Canadian Unicorn on the national leadership ledger (excluded from spinoff unicorn counts above).'
+                      : activeRootKey === 'shopify' 
+                        ? (selectedNode.unicornRegion === 'Canadian' 
+                            ? 'Confirmed Canadian Unicorn listed on the national leadership ledger.' 
+                            : 'International portfolio unicorn backed by Shopify Ventures / partner integration.')
+                        : activeRootKey === 'blackberry'
+                          ? 'Confirmed Canadian Unicorn listed on the national leadership ledger.'
+                          : 'Unicorn-class company originating from anchor ecosystem lineage.'}
                   </div>
                 </div>
               )}
