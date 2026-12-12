@@ -6,11 +6,11 @@ import { Unicorn, CmaDecadeStat } from "@prisma/client";
 export const metadata: Metadata = {
   title: "Canadian Tech Ecosystem Vitality & Survival Analysis | UnicornNorth",
   description:
-    "Analyze the vitality, survival spectrum, retention, and current status of Canada's 121 historical unicorns—from active public champions and private scale-ups to acquisitions and restructuring.",
+    "Analyze the vitality, survival spectrum, retention, and current status of Canada's 123 historical unicorns—from active public champions and private scale-ups to acquisitions and restructuring.",
   openGraph: {
     title: "Canadian Tech Ecosystem Vitality & Survival Analysis | UnicornNorth",
     description:
-      "Analyze the vitality, survival spectrum, retention, and current status of Canada's 121 historical unicorns—from active public champions and private scale-ups to acquisitions and restructuring.",
+      "Analyze the vitality, survival spectrum, retention, and current status of Canada's 123 historical unicorns—from active public champions and private scale-ups to acquisitions and restructuring.",
     url: "https://www.unicornnorth.com/vitality",
     siteName: "UnicornNorth",
     images: [

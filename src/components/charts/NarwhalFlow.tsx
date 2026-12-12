@@ -30,17 +30,17 @@ const NODES: SankeyNode[] = [
 
 const LINKS: SankeyLink[] = [
   // Canada to Provinces
-  { source: "canada", target: "ontario", value: 1827.55 },
-  { source: "canada", target: "quebec", value: 107 },
+  { source: "canada", target: "ontario", value: 1828.79 },
+  { source: "canada", target: "quebec", value: 108.35 },
   { source: "canada", target: "bc", value: 105.2 },
   { source: "canada", target: "atlantic", value: 4 },
   { source: "canada", target: "prairies", value: 11.5 },
   
   // Provinces to CMAs
   { source: "ontario", target: "ottawa", value: 1494 },
-  { source: "ontario", target: "toronto", value: 342.55 },
+  { source: "ontario", target: "toronto", value: 343.79 },
   { source: "ontario", target: "kwc", value: 158 },
-  { source: "quebec", target: "montreal", value: 107 },
+  { source: "quebec", target: "montreal", value: 108.35 },
   { source: "bc", target: "vancouver", value: 105.2 },
   { source: "prairies", target: "calgary", value: 11.5 },
   { source: "atlantic", target: "atlantic_cma", value: 4 },
@@ -58,6 +58,7 @@ const LINKS: SankeyLink[] = [
   { source: "toronto", target: "ai", value: 57.35 },
   { source: "toronto", target: "fintech", value: 23.5 },
   { source: "toronto", target: "health", value: 7 },
+  { source: "toronto", target: "ecommerce", value: 1.24 },
   { source: "toronto", target: "other_sector", value: 142.7 },
 
   // Kitchener Sectors
@@ -69,6 +70,7 @@ const LINKS: SankeyLink[] = [
   { source: "montreal", target: "fintech", value: 43 },
   { source: "montreal", target: "ecommerce", value: 5 },
   { source: "montreal", target: "other_sector", value: 59 },
+  { source: "montreal", target: "health", value: 1.35 },
 
   // Vancouver Sectors
   { source: "vancouver", target: "telecom", value: 36 },
@@ -91,7 +93,7 @@ export default function NarwhalFlow() {
   const nodePositions: Record<string, {x:number;y:number;h:number}> = {};
   [0,1,2,3].forEach(l => {
     const nodesInLevel = NODES.filter(n => n.x === l);
-    const levelTotal = l === 0 ? 2236.1 : LINKS.filter(link => {
+    const levelTotal = l === 0 ? 2238.73 : LINKS.filter(link => {
       const targetNode = NODES.find(n => n.id === link.target);
       return targetNode && targetNode.x === l;
     }).reduce((sum, link) => sum + link.value, 0);
@@ -101,7 +103,7 @@ export default function NarwhalFlow() {
     
     let currentY = PAD;
     nodesInLevel.forEach((node) => {
-      const nodeValue = l === 0 ? 2236.1 : LINKS.filter(link => 
+      const nodeValue = l === 0 ? 2238.73 : LINKS.filter(link => 
         (l === 1 || l === 2 || l === 3) && link.target === node.id
       ).reduce((sum, link) => sum + link.value, 0);
       
@@ -128,7 +130,7 @@ export default function NarwhalFlow() {
     const srcX = src.x + NODE_W, srcY = src.y + src.h/2;
     const tgtX = tgt.x, tgtY = tgt.y + tgt.h/2;
     const midX = (srcX + tgtX) / 2;
-    const scale = (H - 2*PAD) / 2236.1;
+    const scale = (H - 2*PAD) / 2238.73;
     return {
       path: `M${srcX},${srcY} C${midX},${srcY} ${midX},${tgtY} ${tgtX},${tgtY}`,
       thickness: Math.max(link.value * scale, 1.5), index: i,

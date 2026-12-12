@@ -174,6 +174,8 @@ const unicorns = [
   ["Beacon Software", 2024, 2, "Active: age uses current year (2026)", "Toronto", "AI Rollup", "Nilam Ganenthiran, Divya Gupta", "2020s", 2.40, "Private", false, null],
   ["Taalas", 2023, 3, "Capped at 2026: Acquired by AMD for US$2.9B; announced Aug 2026, closed Nov 2026", "Toronto", "AI Hardware", "Ljubisa Bajic, Drago Ignjatovic, Lejla Bajic", "2020s", 4.10, "Acquired", false, "US"],
   ["Kepler Communications", 2015, 11, "Active: age uses current year (2026)", "Toronto", "Space Tech", "Mina Mitry, Wen Cheng Chong, Mark Michael, Jeffrey Osborne", "2020s", 1.40, "Private", false, null],
+  ["Clutch", 2016, 10, "Active: age uses current year (2026)", "Toronto", "E-commerce", "Stephen Seibel, Andrew Dolinski, Chris Dolinski", "2020s", 1.24, "Private", false, null],
+  ["AlayaCare", 2014, 12, "Active: age uses current year (2026)", "Montréal", "Healthtech", "Adrian Schauer, Brady Murphy, Neil Grunberg", "2020s", 1.35, "Private", false, null],
 ];
 
 const results = unicorns.map(u => {

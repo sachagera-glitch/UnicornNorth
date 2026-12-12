@@ -599,6 +599,16 @@
       "slug": "kepler-communications",
       "domain": "kepler.space",
       "logoUrl": "/logos/kepler-communications.png"
+    },
+    "Clutch": {
+      "slug": "clutch",
+      "domain": "clutch.ca",
+      "logoUrl": "/logos/clutch.png"
+    },
+    "AlayaCare": {
+      "slug": "alayacare",
+      "domain": "alayacare.com",
+      "logoUrl": "/logos/alayacare.png"
     }
   },
   "cusp": {
@@ -646,11 +656,6 @@
       "slug": "klue",
       "domain": "klue.com",
       "logoUrl": "/logos/klue.png"
-    },
-    "AlayaCare": {
-      "slug": "alayacare",
-      "domain": "alayacare.com",
-      "logoUrl": "/logos/alayacare.png"
     },
     "Vendasta": {
       "slug": "vendasta",
@@ -701,11 +706,6 @@
       "slug": "spellbook",
       "domain": "spellbook.legal",
       "logoUrl": "/logos/spellbook.png"
-    },
-    "Clutch": {
-      "slug": "clutch",
-      "domain": "clutch.ca",
-      "logoUrl": "/logos/clutch.png"
     },
     "Electrovaya": {
       "slug": "electrovaya",

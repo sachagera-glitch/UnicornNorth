@@ -26,6 +26,7 @@ export default function MasterLedger({ data }: { data: UnicornRow[] }) {
   const [sortDir, setSortDir] = useState<"asc" | "desc">("desc");
   const [filterStatus, setFilterStatus] = useState<string>("all");
   const [filterDecade, setFilterDecade] = useState<string>("all");
+  const [searchQuery, setSearchQuery] = useState<string>("");
 
   const handleSort = (field: SortField) => {
     if (sortField === field) {
@@ -45,6 +46,12 @@ export default function MasterLedger({ data }: { data: UnicornRow[] }) {
     }
     if (filterDecade !== "all") {
       filtered = filtered.filter((u) => u.firstUnicornDecade === filterDecade);
+    }
+    const q = searchQuery.trim().toLowerCase();
+    if (q) {
+      filtered = filtered.filter((u) =>
+        (u.companyName || "").toLowerCase().includes(q)
+      );
     }
 
     filtered.sort((a, b) => {
@@ -66,7 +73,7 @@ export default function MasterLedger({ data }: { data: UnicornRow[] }) {
     });
 
     return filtered;
-  }, [data, sortField, sortDir, filterStatus, filterDecade]);
+  }, [data, sortField, sortDir, filterStatus, filterDecade, searchQuery]);
 
   const sortIndicator = (field: SortField) =>
     sortField === field ? (sortDir === "asc" ? " ↑" : " ↓") : "";
@@ -136,6 +143,52 @@ export default function MasterLedger({ data }: { data: UnicornRow[] }) {
           <option value="2010s">2010s Peak</option>
           <option value="2020s">2020s Peak</option>
         </select>
+        <div
+          style={{
+            position: "relative",
+            display: "flex",
+            alignItems: "center",
+          }}
+        >
+          <input
+            type="text"
+            value={searchQuery}
+            onChange={(e) => setSearchQuery(e.target.value)}
+            placeholder="Search company..."
+            aria-label="Search company"
+            style={{
+              fontFamily: "'Roboto Mono', monospace",
+              fontSize: "0.7rem",
+              padding: searchQuery ? "0.4rem 1.6rem 0.4rem 0.75rem" : "0.4rem 0.75rem",
+              border: "1px solid var(--border)",
+              borderRadius: 2,
+              background: "var(--paper)",
+              color: "var(--navy)",
+              outline: "none",
+              minWidth: "190px",
+            }}
+          />
+          {searchQuery && (
+            <button
+              type="button"
+              onClick={() => setSearchQuery("")}
+              aria-label="Clear company search"
+              style={{
+                position: "absolute",
+                right: "0.45rem",
+                background: "transparent",
+                border: "none",
+                color: "var(--slate-light)",
+                cursor: "pointer",
+                fontSize: "0.85rem",
+                lineHeight: 1,
+                padding: "0 0.15rem",
+              }}
+            >
+              ×
+            </button>
+          )}
+        </div>
         <div
           className="data-label"
           style={{ marginLeft: "auto" }}
@@ -229,6 +282,22 @@ export default function MasterLedger({ data }: { data: UnicornRow[] }) {
                 <td>{statusBadge(u.companyStatus)}</td>
               </tr>
             ))}
+            {sorted.length === 0 && (
+              <tr>
+                <td
+                  colSpan={8}
+                  style={{
+                    textAlign: "center",
+                    padding: "2rem 1rem",
+                    color: "var(--text-secondary)",
+                    fontFamily: "'Roboto Mono', monospace",
+                    fontSize: "0.75rem",
+                  }}
+                >
+                  No matching companies found.
+                </td>
+              </tr>
+            )}
           </tbody>
         </table>
       </div>

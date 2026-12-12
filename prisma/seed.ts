@@ -49,7 +49,7 @@ async function main() {
     await client.query("DELETE FROM cma_decade_stats");
     await client.query("DELETE FROM unicorns");
 
-    // ── Unicorns (121 companies) ──────────────
+    // ── Unicorns (123 companies) ──────────────
     const unicorns = [
       ["Nortel / BNR", 1895, 114, "Capped at 2009: Filed Ch. 11 / CCAA bankruptcy in 2009", "Ottawa-Gatineau", "Telecom", 'N/A', "1990s", 768.6, "Defunct", false, null],
       ["JDS Uniphase (JDSU)", 1981, 34, "Capped at 2015: Split into Lumentum & Viavi 2015; JDSU name retired", "Ottawa-Gatineau", "Telecom", 'Jozef Straus; Kevin Kalkhoven', "1990s", 295.0, "Acquired", false, 'US'],
@@ -172,6 +172,8 @@ async function main() {
       ["Blue J", 2015, 11, "Active: age uses current year (2026)", "Toronto", "AI", "Benjamin Alarie, Anthony Niblett, Albert Yoon, Brett Janssen", "2020s", 1.0, "Private", false, null],
       ["Taalas", 2023, 3, "Capped at 2026: Acquired by AMD for US$2.9B; announced Aug 2026, closed Nov 2026", "Toronto", "AI Hardware", "Ljubisa Bajic, Drago Ignjatovic, Lejla Bajic", "2020s", 4.10, "Acquired", false, "US"],
       ["Kepler Communications", 2015, 11, "Active: age uses current year (2026)", "Toronto", "Space Tech", "Mina Mitry, Wen Cheng Chong, Mark Michael, Jeffrey Osborne", "2020s", 1.40, "Private", false, null],
+      ["Clutch", 2016, 10, "Active: age uses current year (2026)", "Toronto", "E-commerce", "Stephen Seibel, Andrew Dolinski, Chris Dolinski", "2020s", 1.24, "Private", false, null],
+      ["AlayaCare", 2014, 12, "Active: age uses current year (2026)", "Montréal", "Healthtech", "Adrian Schauer, Brady Murphy, Neil Grunberg", "2020s", 1.35, "Private", false, null],
     ];
 
     for (const u of unicorns) {
@@ -211,7 +213,7 @@ async function main() {
       ["Toronto", "1990s", 2, 0.50],
       ["Toronto", "2000s", 2, 0.40],
       ["Toronto", "2010s", 3, 0.55],
-      ["Toronto", "2020s", 40, 6.45],
+      ["Toronto", "2020s", 41, 6.61],
 
       // Vancouver
       ["Vancouver", "1990s", 1, 0.63],
@@ -229,7 +231,7 @@ async function main() {
       ["Montréal", "1990s", 1, 0.31],
       ["Montréal", "2000s", 1, 0.28],
       ["Montréal", "2010s", 2, 0.51],
-      ["Montréal", "2020s", 11, 2.56],
+      ["Montréal", "2020s", 12, 2.80],
 
       // St. John's
       ["St. John's", "2020s", 1, 4.69],
@@ -265,7 +267,6 @@ async function main() {
       ["Ecopia AI", "Toronto", "AI"],
       ["Float Financial", "Toronto", "Fintech (business banking / spend management)"],
       ["Klue", "Vancouver", "SaaS"],
-      ["AlayaCare", "Montréal", "HealthTech"],
       ["Vendasta", "Saskatoon", "SaaS"],
       ["Vidyard", "Waterloo-Kitchener-C", "MarTech"],
       ["Certn", "Victoria", "Trust & ID"],
@@ -276,7 +277,6 @@ async function main() {
       ["Blackline Safety", "Calgary", "IoT/Safety"],
       ["Colab Software", "St. John's", "Engineering Software"],
       ["Spellbook", "St. John's", "Legal AI"],
-      ["Clutch", "Toronto", "E-Commerce / Auto Retail"],
       ["Electrovaya", "Toronto", "Energy Storage / Batteries"],
       ["Relay", "Toronto", "Fintech (SMB banking)"],
     ];

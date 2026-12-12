@@ -725,6 +725,18 @@
       "geocodeQuery": "196 Spadina Ave, Toronto, ON, Canada",
       "lat": 43.650133,
       "lng": -79.397374
+    },
+    "Clutch": {
+      "address": "60 Adelaide St E, Toronto, ON M5C 3E4",
+      "geocodeQuery": "60 Adelaide St E, Toronto, ON, Canada",
+      "lat": 43.651227,
+      "lng": -79.375831
+    },
+    "AlayaCare": {
+      "address": "4200 Blvd Saint-Laurent, Suite 800, Montréal, QC H2W 2R2",
+      "geocodeQuery": "4200 Boulevard Saint-Laurent, Montreal, QC, Canada",
+      "lat": 45.517902,
+      "lng": -73.582321
     }
   },
   "cusp": {
@@ -781,12 +793,6 @@
       "geocodeQuery": "777 Hornby St, Vancouver, BC, Canada",
       "lat": 49.28294,
       "lng": -123.121892
-    },
-    "AlayaCare": {
-      "address": "4200 Blvd Saint-Laurent, Suite 800, Montréal, QC H2W 2R2",
-      "geocodeQuery": "4200 Boulevard Saint-Laurent, Montreal, QC, Canada",
-      "lat": 45.517902,
-      "lng": -73.582321
     },
     "Vendasta": {
       "address": "410 22nd St E, 15th Floor, Saskatoon, SK S7K 5T6",
@@ -847,12 +853,6 @@
       "geocodeQuery": "99 Airport Rd, St. John's, NL, Canada",
       "lat": 47.606485,
       "lng": -52.743123
-    },
-    "Clutch": {
-      "address": "60 Adelaide St E, Toronto, ON M5C 3E4",
-      "geocodeQuery": "60 Adelaide St E, Toronto, ON, Canada",
-      "lat": 43.651227,
-      "lng": -79.375831
     },
     "Electrovaya": {
       "address": "6688 Kitimat Rd, Mississauga, ON L5N 1P8",

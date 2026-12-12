@@ -450,7 +450,7 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
               </h4>
               <ul style={{ margin: 0, paddingLeft: "1.2rem", fontSize: "0.82rem", lineHeight: 1.55, color: "var(--slate)" }}>
                 <li>
-                  <strong>Alumni-Founded Startups:</strong> Companies founded or co-founded by former BlackBerry / Research In Motion (RIM) engineers, product leaders, and executives.
+                  <strong>Alumni-Founded Startups:</strong> Companies founded or co-founded by former BlackBerry / Research In Motion (RIM) engineers, product leaders, and executives with <strong>more than 2 years of experience</strong> at BlackBerry.
                 </li>
                 <li>
                   <strong>Acquired & Closed Alumni Ventures:</strong> Notable alumni exits (e.g., Magnet Forensics, Auvik Networks, Kindred AI, Well.ca, Rypple, Panacis) as well as documented closed startups (marked <code>[CLOSED]</code> in this preliminary draft) are included for historical completeness.
@@ -471,6 +471,9 @@ export default function LineageTab({ initialRootKey = "shopify" }: Props) {
               <ul style={{ margin: 0, paddingLeft: "1.2rem", fontSize: "0.82rem", lineHeight: 1.55, color: "var(--slate)" }}>
                 <li>
                   <strong>Unaffiliated Waterloo Ecosystem Companies:</strong> Waterloo-region startups or university spinouts without a documented BlackBerry / RIM founder or co-founder lineage.
+                </li>
+                <li>
+                  <strong>Short-Tenure Alumni (≤ 2 Years):</strong> Startups founded by former BlackBerry employees with 2 years or less of tenure at BlackBerry are excluded from the table.
                 </li>
                 <li>
                   <strong>Non-Founder Employees & Advisors:</strong> Ventures where BlackBerry alumni participated solely as later-stage employees, advisors, or minor non-lead angel investors rather than founders or institutional creators.

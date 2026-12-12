@@ -13,7 +13,6 @@ const cuspData = [
   { name: "Float Financial", cma: "Toronto", val: 550, growth: 42.4, sector: "Fintech" },
   { name: "Klue", cma: "Vancouver", val: 750, growth: 85, sector: "SaaS" },
   { name: "Bench", cma: "Vancouver", val: 600, growth: 55, sector: "Fintech" },
-  { name: "AlayaCare", cma: "Montréal", val: 800, growth: 70, sector: "HealthTech" },
   { name: "Vendasta", cma: "Saskatoon", val: 700, growth: 65, sector: "SaaS" },
   { name: "Vidyard", cma: "Waterloo-Kitchener-C", val: 600, growth: 60, sector: "MarTech" },
   { name: "Certn", cma: "Victoria", val: 600, growth: 75, sector: "Trust & ID" },
@@ -24,7 +23,6 @@ const cuspData = [
   { name: "Blackline Safety", cma: "Calgary", val: 510, growth: 60, sector: "IoT/Safety" },
   { name: "Colab Software", cma: "St. John's", val: 700, growth: 80, sector: "Engineering Software" },
   { name: "Spellbook", cma: "St. John's", val: 490, growth: 85, sector: "Legal AI" },
-  { name: "Clutch", cma: "Toronto", val: 575, growth: 80, sector: "E-Commerce / Auto Retail" },
   { name: "Electrovaya", cma: "Toronto", val: 700, growth: 70, sector: "Energy Storage / Batteries" },
   { name: "Relay", cma: "Toronto", val: 400, growth: 85, sector: "Fintech (SMB banking)" },
 ];

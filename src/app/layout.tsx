@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.unicornnorth.com"),
   title: "UnicornNorth — The Definitive Canadian Tech Ecosystem Ledger",
   description:
-    "Explore the 121 companies that define the Canadian tech ecosystem. From Toronto's AI surge to Ottawa-Gatineau's deep-tech compounding and Vancouver's biotech hubs, track $2.24 Trillion in aggregate peak value creation.",
+    "Explore the 123 companies that define the Canadian tech ecosystem. From Toronto's AI surge to Ottawa-Gatineau's deep-tech compounding and Vancouver's biotech hubs, track $2.24 Trillion in aggregate peak value creation.",
   keywords: [
     "Canadian unicorns",
     "Toronto tech ecosystem",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "UnicornNorth — The Canadian Tech Ecosystem Ledger",
     description:
-      "121 companies. $2.24T CAD. The definitive chronicle of Canadian value creation across Toronto, Ottawa, Vancouver, and Montreal.",
+      "123 companies. $2.24T CAD. The definitive chronicle of Canadian value creation across Toronto, Ottawa, Vancouver, and Montreal.",
     url: "https://www.unicornnorth.com",
     siteName: "UnicornNorth",
     locale: "en_CA",
@@ -61,6 +61,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    site: "@UnicornNorthCA",
+    creator: "@UnicornNorthCA",
     title: "UnicornNorth — Canadian Tech Ledger",
     description: "Tracking the $2.24T evolution of the Canadian tech ecosystem.",
     images: ["/og-image.png"],
@@ -129,7 +131,7 @@ export default function RootLayout({
                 "@context": "https://schema.org",
                 "@type": "Dataset",
                 "name": "UnicornNorth Canadian Tech Ecosystem Ledger",
-                "description": "A comprehensive dataset of 121 Canadian unicorn companies representing $2.24T in aggregate peak valuation.",
+                "description": "A comprehensive dataset of 123 Canadian unicorn companies representing $2.24T in aggregate peak valuation.",
                 "url": "https://www.unicornnorth.com/",
                 "license": "https://creativecommons.org/licenses/by/4.0/",
                 "keywords": "Canadian tech, Unicorns, Venture Capital, Toronto, Ottawa, Vancouver, Montreal",

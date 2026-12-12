@@ -25,7 +25,7 @@ export function normalizeSpecialtySector(raw: string | null | undefined): Specia
   if (
     s.includes("quantum") ||
     s.includes("deep-tech") ||
-    s.includes("ai")
+    /\bai\b/.test(s)
   ) {
     return SPECIALTY_SECTORS.ai_quantum;
   }
